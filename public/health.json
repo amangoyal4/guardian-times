@@ -1,5 +1,5 @@
 {
-  "ts": "2026-11-28T01:39:27.855Z",
+  "ts": "2026-11-29T01:36:33.908Z",
   "health": [
     {
       "id": "et-markets",
@@ -12,7 +12,7 @@
       "id": "bs-markets",
       "name": "Business Standard — Markets",
       "ok": true,
-      "count": 100,
+      "count": 32,
       "error": null
     },
     {
@@ -40,21 +40,21 @@
       "id": "fe-markets",
       "name": "Financial Express — Market",
       "ok": true,
-      "count": 33,
+      "count": 19,
       "error": null
     },
     {
       "id": "fe-business",
       "name": "Financial Express — Business",
       "ok": true,
-      "count": 27,
+      "count": 16,
       "error": null
     },
     {
       "id": "firstpost-biz",
       "name": "Firstpost — Business",
       "ok": true,
-      "count": 8,
+      "count": 5,
       "error": null
     },
     {
@@ -138,7 +138,7 @@
       "id": "cnbctv18-mkt",
       "name": "CNBC-TV18 — Market",
       "ok": true,
-      "count": 100,
+      "count": 49,
       "error": null
     },
     {
@@ -152,7 +152,7 @@
       "id": "bs-economy",
       "name": "Business Standard — Economy",
       "ok": true,
-      "count": 12,
+      "count": 4,
       "error": null
     },
     {
@@ -165,9 +165,9 @@
     {
       "id": "sebi-press",
       "name": "SEBI — Press Releases",
-      "ok": false,
-      "count": 0,
-      "error": "getaddrinfo EAI_AGAIN www.sebi.gov.in"
+      "ok": true,
+      "count": 30,
+      "error": null
     },
     {
       "id": "nse-circ",
