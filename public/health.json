@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-08T01:36:21.031Z",
+  "ts": "2026-12-09T01:36:03.969Z",
   "health": [
     {
       "id": "et-markets",
@@ -40,21 +40,21 @@
       "id": "fe-markets",
       "name": "Financial Express — Market",
       "ok": true,
-      "count": 42,
+      "count": 41,
       "error": null
     },
     {
       "id": "fe-business",
       "name": "Financial Express — Business",
       "ok": true,
-      "count": 36,
+      "count": 34,
       "error": null
     },
     {
       "id": "firstpost-biz",
       "name": "Firstpost — Business",
       "ok": true,
-      "count": 12,
+      "count": 13,
       "error": null
     },
     {
@@ -109,9 +109,9 @@
     {
       "id": "mc-economy",
       "name": "Moneycontrol — Economy",
-      "ok": true,
-      "count": 4,
-      "error": null
+      "ok": false,
+      "count": 0,
+      "error": "Status code 502"
     },
     {
       "id": "bl-economy",
@@ -152,15 +152,15 @@
       "id": "bs-economy",
       "name": "Business Standard — Economy",
       "ok": true,
-      "count": 20,
+      "count": 16,
       "error": null
     },
     {
       "id": "rbi-press",
       "name": "RBI — Press Releases",
-      "ok": false,
-      "count": 0,
-      "error": "Status code 418"
+      "ok": true,
+      "count": 10,
+      "error": null
     },
     {
       "id": "sebi-press",
@@ -173,7 +173,7 @@
       "id": "nse-circ",
       "name": "NSE — Circulars",
       "ok": true,
-      "count": 31,
+      "count": 25,
       "error": null
     },
     {
