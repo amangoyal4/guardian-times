@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-09T01:36:03.969Z",
+  "ts": "2026-12-10T01:36:04.374Z",
   "health": [
     {
       "id": "et-markets",
@@ -12,7 +12,7 @@
       "id": "bs-markets",
       "name": "Business Standard — Markets",
       "ok": true,
-      "count": 100,
+      "count": 78,
       "error": null
     },
     {
@@ -40,14 +40,14 @@
       "id": "fe-markets",
       "name": "Financial Express — Market",
       "ok": true,
-      "count": 41,
+      "count": 51,
       "error": null
     },
     {
       "id": "fe-business",
       "name": "Financial Express — Business",
       "ok": true,
-      "count": 34,
+      "count": 41,
       "error": null
     },
     {
@@ -109,9 +109,9 @@
     {
       "id": "mc-economy",
       "name": "Moneycontrol — Economy",
-      "ok": false,
-      "count": 0,
-      "error": "Status code 502"
+      "ok": true,
+      "count": 4,
+      "error": null
     },
     {
       "id": "bl-economy",
@@ -173,7 +173,7 @@
       "id": "nse-circ",
       "name": "NSE — Circulars",
       "ok": true,
-      "count": 25,
+      "count": 28,
       "error": null
     },
     {
