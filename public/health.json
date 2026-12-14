@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-13T01:35:39.032Z",
+  "ts": "2026-12-14T01:34:55.436Z",
   "health": [
     {
       "id": "et-markets",
@@ -12,7 +12,7 @@
       "id": "bs-markets",
       "name": "Business Standard — Markets",
       "ok": true,
-      "count": 48,
+      "count": 45,
       "error": null
     },
     {
@@ -40,14 +40,14 @@
       "id": "fe-markets",
       "name": "Financial Express — Market",
       "ok": true,
-      "count": 4,
+      "count": 8,
       "error": null
     },
     {
       "id": "fe-business",
       "name": "Financial Express — Business",
       "ok": true,
-      "count": 10,
+      "count": 16,
       "error": null
     },
     {
@@ -152,7 +152,7 @@
       "id": "bs-economy",
       "name": "Business Standard — Economy",
       "ok": true,
-      "count": 6,
+      "count": 16,
       "error": null
     },
     {
