@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-15T01:37:28.224Z",
+  "ts": "2026-12-16T00:07:32.221Z",
   "health": [
     {
       "id": "et-markets",
@@ -25,9 +25,9 @@
     {
       "id": "mc-business",
       "name": "Moneycontrol — Business",
-      "ok": true,
-      "count": 15,
-      "error": null
+      "ok": false,
+      "count": 0,
+      "error": "Status code 403"
     },
     {
       "id": "bl-markets",
@@ -47,15 +47,15 @@
       "id": "fe-business",
       "name": "Financial Express — Business",
       "ok": true,
-      "count": 25,
+      "count": 32,
       "error": null
     },
     {
       "id": "firstpost-biz",
       "name": "Firstpost — Business",
-      "ok": true,
-      "count": 10,
-      "error": null
+      "ok": false,
+      "count": 0,
+      "error": "Status code 429"
     },
     {
       "id": "et-economy",
@@ -102,16 +102,16 @@
     {
       "id": "mc-markets",
       "name": "Moneycontrol — Markets",
-      "ok": true,
-      "count": 4,
-      "error": null
+      "ok": false,
+      "count": 0,
+      "error": "Status code 403"
     },
     {
       "id": "mc-economy",
       "name": "Moneycontrol — Economy",
-      "ok": true,
-      "count": 4,
-      "error": null
+      "ok": false,
+      "count": 0,
+      "error": "Status code 403"
     },
     {
       "id": "bl-economy",
@@ -152,7 +152,7 @@
       "id": "bs-economy",
       "name": "Business Standard — Economy",
       "ok": true,
-      "count": 20,
+      "count": 28,
       "error": null
     },
     {
@@ -173,7 +173,7 @@
       "id": "nse-circ",
       "name": "NSE — Circulars",
       "ok": true,
-      "count": 25,
+      "count": 32,
       "error": null
     },
     {
