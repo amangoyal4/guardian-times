@@ -1,30 +1,17 @@
 name: Build Guardian Times
 
 on:
-  schedule:
-    # The edition publishes at ~07:30 AM IST — that first slot is the one that matters.
-    # GitHub's FREE scheduler is best-effort: it often runs crons late, and on a quiet
-    # day can drop one entirely (it skipped 22 Jun once). So every later slot is a
-    # SILENT FALLBACK spread across the morning — if an earlier one is late or dropped,
-    # a later one still lands today's edition. The guard step below makes this safe:
-    # once today's edition exists, every remaining trigger detects it and does nothing,
-    # so the Gemini quota is spent exactly ONCE per day no matter how many slots fire.
-    # (For punctual 07:30 delivery, an external cron-job.org → repository_dispatch is
-    # the reliable trigger; these crons are the zero-setup backup.)
-    - cron: '30 1 * * *'    # 07:00 IST  (the daily edition)
-    - cron: '50 1 * * *'    # 07:20 IST  (fallback, if 7:00 was late/dropped)
-    - cron: '20 2 * * *'    # 07:50 IST  (fallback)
-    - cron: '0 4 * * *'     # 09:30 IST  (fallback)
-    - cron: '30 6 * * *'    # 12:00 IST  (fallback)
-    - cron: '0 8 * * *'     # 13:30 IST  (last-chance fallback)
-  # PRIMARY reliable trigger: an external cron service (e.g. cron-job.org) hits the
-  # GitHub API at 07:30 IST sharp and fires this. GitHub's own scheduler is best-
-  # effort and runs cron HOURS LATE (or skips it), so the crons above are just free
-  # backups. The guard step below dedupes them all — whoever runs first that morning
-  # builds; the rest skip. See repo notes for the one-time cron-job.org + token setup.
-  repository_dispatch:
-    types: [daily-build]
-  workflow_dispatch:         # manual "Run workflow" button in the Actions tab
+  # NO-API MODE (since 2026-12-18). The Gemini content build is RETIRED — content is
+  # now written each morning by a Claude cloud routine (tools/MORNING_WRITER.md), which
+  # writes data/claude-edition.json and pushes it. That push fires this workflow, which
+  # assembles the page from Claude's content and voices the briefing with Gemini TTS
+  # (the only paid call — audio only). The old daily schedule + repository_dispatch
+  # triggers were removed so Gemini is never used for content again.
+  push:
+    branches: [main]
+    paths:
+      - 'data/claude-edition.json'
+  workflow_dispatch:         # manual "Run workflow" / routine fallback — always builds
 
 permissions:
   contents: write

@@ -35,6 +35,12 @@ const LIB_STATE = path.join(__dirname, '..', 'archive', 'seen-library.json');
 const LIB_POOL = path.join(__dirname, '..', 'archive', 'library-pool.json');
 // Last-good Fund Manager interviews — reused if the YouTube Data API fails a run.
 const MGR_POOL = path.join(__dirname, '..', 'archive', 'managers-pool.json');
+// NO-API CONTENT MODE. When the morning cloud routine has written today's edition
+// here (Claude's own curation + summaries + mechanism + briefing script), the build
+// uses it verbatim and skips EVERY Gemini content call (selection, summaries,
+// mechanism, briefing script). The only Gemini call left is the TTS that voices the
+// briefing — so the Gemini key is needed for audio only. See tools/MORNING_WRITER.md.
+const CLAUDE_EDITION = path.join(__dirname, '..', 'data', 'claude-edition.json');
 
 // How many stories to carry per section after the editorial cut (~24 total,
 // India-first). Now that the build runs ONCE a day it gets the full free-tier daily
@@ -290,8 +296,87 @@ async function localizeThumbs(videos, dir) {
   try { for (const f of fs.readdirSync(tdir)) if (/^lib-.*\.jpg$/.test(f) && !keep.has(f)) fs.unlinkSync(path.join(tdir, f)); } catch {}
 }
 
+// Load the Claude-written edition if present (no-API content mode). Returns null if
+// absent or malformed, so the build cleanly falls back to the Gemini path.
+function loadClaudeEdition() {
+  try {
+    const c = JSON.parse(fs.readFileSync(CLAUDE_EDITION, 'utf8'));
+    return (c && c.sections) ? c : null;
+  } catch { return null; }
+}
+
+// Build an edition from Claude-written content. No Gemini content calls; free
+// enrichment (market ticker, Library videos, fund-manager interviews) runs as usual,
+// and the briefing is voiced by Gemini TTS ONLY if a key is present (otherwise the
+// page ships without audio rather than failing).
+async function buildFromClaude(content) {
+  const t0 = Date.now();
+  const SECTIONS = ['macro', 'sector', 'india', 'global', 'compliance'];
+  const buckets = {};
+  for (const k of SECTIONS) {
+    buckets[k] = (content.sections[k] || []).map((s) => ({
+      source: s.source, headline: s.headline, summary: s.summary,
+      soWhat: s.soWhat || '', link: s.link, chart: null, aiGenerated: true,
+      title: s.headline, isIndian: k !== 'global',
+    }));
+  }
+  const mechanism = content.mechanism || null;
+
+  // Free enrichment — no Gemini.
+  const [market, libPool, managersRaw] = await Promise.all([
+    fetchMarket().catch(() => null),
+    fetchLibrary().catch(() => ({ videos: [] })),
+    fetchManagerInterviews().catch(() => []),
+  ]);
+  const library = { videos: (libPool?.videos || []).slice(0, 6) };
+  try { await localizeThumbs(library.videos, PUBLIC_DIR); } catch {}
+  let managers = managersRaw || [];
+  if (managers.length) { try { fs.writeFileSync(MGR_POOL, JSON.stringify(managers)); } catch {} }
+  else { try { const cached = JSON.parse(fs.readFileSync(MGR_POOL, 'utf8')); if (cached.length) managers = cached; } catch {} }
+
+  // Audio: Claude wrote the script; Gemini TTS voices it only if a key is available.
+  const audioScript = content.audioScript || '';
+  const chapterTitles = content.chapterTitles || [];
+  let audioFile = '', audioTiming = null;
+  if (audioScript) {
+    try {
+      const voice = await synthesizeBriefing(audioScript);
+      if (voice && voice.mp3) {
+        fs.mkdirSync(PUBLIC_DIR, { recursive: true });
+        fs.writeFileSync(path.join(PUBLIC_DIR, 'briefing.mp3'), voice.mp3);
+        audioFile = `briefing.mp3?v=${Date.now()}`;
+        audioTiming = voice.timing || null;
+      }
+    } catch (e) { console.log('  ⚠ TTS skipped (no key or failure):', e.message); }
+  }
+
+  const html = buildHTML({
+    ...buckets, market, mechanism, explainers: [], myths: [], library, managers,
+    audioScript, audioFile, chapterTitles, audioTiming,
+    runTime: new Date().toUTCString(),
+  });
+  const stamp = writeEdition(html, PUBLIC_DIR);
+
+  // Dedup + theme memory, so tomorrow's pool excludes today's stories.
+  const seen = loadSeen();
+  const links = SECTIONS.flatMap((k) => buckets[k].map((s) => s.link).filter(Boolean));
+  saveSeen(new Set([...seen, ...links.map((l) => l.split('?')[0].replace(/\/$/, ''))]));
+  saveRecent(loadRecent(), buckets);
+  fs.writeFileSync(path.join(PUBLIC_DIR, 'health.json'), JSON.stringify({ ts: new Date().toISOString(), source: 'claude-edition' }, null, 2));
+
+  const counts = SECTIONS.map((k) => `${k}:${buckets[k].length}`).join(' ');
+  console.log(`✅ Claude edition ${stamp} built — ${counts} — audio:${audioFile ? 'yes' : 'no'} — ${((Date.now() - t0) / 1000).toFixed(1)}s`);
+}
+
 async function main() {
   const t0 = Date.now();
+  // NO-API CONTENT MODE: if the morning cloud routine wrote today's edition, build
+  // from it and skip every Gemini content call — only TTS runs (needs the key).
+  const claudeContent = loadClaudeEdition();
+  if (claudeContent) {
+    console.log('📝 Building from Claude-written edition (data/claude-edition.json) — no Gemini content, TTS only.');
+    return await buildFromClaude(claudeContent);
+  }
   const seen = loadSeen();
 
   // 1) FETCH
