@@ -34,25 +34,16 @@ jobs:
         with:
           node-version: '20'
 
-      # Once-per-day guard. The external cron service (repository_dispatch) is the
-      # primary trigger; GitHub's own schedules are flaky backups. Whichever fires
-      # FIRST that morning builds today's edition; any later automatic trigger
-      # detects it and SKIPS — so the free Gemini quota is only ever spent ONCE.
-      # It compares the date stamped in public/health.json (written by the last
-      # successful build) against today's UTC date. A manual workflow_dispatch
-      # ALWAYS rebuilds (skip=false) so you can force a refresh.
-      - name: Guard — has today's edition already been built?
+      # No-API mode (since 2026-12-18): the ONLY triggers are a push of
+      # data/claude-edition.json (the morning Claude routine) and manual
+      # workflow_dispatch — both must publish. The old once-a-day Gemini-quota guard
+      # is obsolete (there is no daily Gemini content build to dedupe any more), so we
+      # always build. Kept as a step so the deploy job's `needs...skip` wiring is intact.
+      - name: Guard — always build in no-API mode
         id: guard
         run: |
-          today="$(date -u +'%Y-%m-%d')"
-          built="$(node -e "try{process.stdout.write((require('./public/health.json').ts||'').slice(0,10))}catch{process.stdout.write('')}" 2>/dev/null || echo '')"
-          echo "today=$today  last-built=$built  event=${{ github.event_name }}"
-          if [ "${{ github.event_name }}" != "workflow_dispatch" ] && [ "$built" = "$today" ]; then
-            echo "skip=true" >> "$GITHUB_OUTPUT"
-            echo "✅ Today's edition ($today) already exists — skipping rebuild to protect the Gemini quota."
-          else
-            echo "skip=false" >> "$GITHUB_OUTPUT"
-          fi
+          echo "event=${{ github.event_name }} — building today's Claude edition."
+          echo "skip=false" >> "$GITHUB_OUTPUT"
 
       - name: Install dependencies
         if: steps.guard.outputs.skip != 'true'
