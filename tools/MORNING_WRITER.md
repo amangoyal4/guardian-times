@@ -28,9 +28,18 @@ cap now — write every story at full depth.**
 
 1. `TZ=Asia/Kolkata date +%F` → call it DAY.
 2. `git fetch origin && git checkout main && git pull --ff-only origin main`.
-3. `npm ci || npm install` (needed to run the pool script).
-4. `node src/pool.js` → writes `data/pool.json` (today's free candidate pool, per section).
-   If it fails or the pool is nearly empty, stop and report; do not publish an empty paper.
+3. `npm ci || npm install` (needed only if you fall back to running the pool script).
+4. **Use the pool the GitHub job built.** `.github/workflows/pool.yml` runs at 04:37 IST on
+   GitHub's servers and commits `data/pool.json` (today's free candidate pool, per section).
+   Check `node -e "console.log(require('./data/pool.json').istDate)"`:
+   - If it equals DAY, use it as is. **Do not re-run `node src/pool.js`**: from Claude's
+     cloud the main Indian feeds (Economic Times, Livemint, Moneycontrol, BusinessLine)
+     return 403, so a local re-run gives a much thinner pool and would overwrite the good one.
+   - If it is not DAY yet, the job may be delayed: wait 3 minutes, `git pull --ff-only
+     origin main`, and check again, for up to about 20 minutes.
+   - Still not DAY: fall back to `node src/pool.js`, and use WebSearch to make up for the
+     blocked Indian sources. Say so in your final report.
+   If the pool is nearly empty either way, stop and report; do not publish an empty paper.
 5. Read `data/pool.json`. It has `sections` = { macro, sector, india, global, compliance },
    each a list of candidates `{source, title, rawSummary, link, paywalled, isIndian, published}`.
 
@@ -92,6 +101,8 @@ cap now — write every story at full depth.**
 11. Validate it parses: `node -e "const c=require('./data/claude-edition.json'); if(!c.sections||!c.sections.macro.length) throw new Error('bad edition'); console.log('ok', Object.values(c.sections).reduce((n,a)=>n+a.length,0), 'stories')"`.
 
 12. **Commit and push**: `git add data/claude-edition.json && git commit -m "edition (Claude): DAY" && git push origin main`.
+    Commit only `data/claude-edition.json`, never `data/pool.json`. If the push is rejected
+    because main moved, `git pull --rebase origin main` and push again.
     The push triggers the build workflow, which reads `data/claude-edition.json`, assembles
     the page with the normal layout, **voices the briefing with Gemini TTS (the only paid
     call, audio-only), and deploys to GitHub Pages** — live within a few minutes.

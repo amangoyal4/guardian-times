@@ -1,0 +1,50 @@
+name: Build story pool
+
+# Builds today's candidate story pool (data/pool.json) on GitHub's servers and commits
+# it, ahead of the 05:30 IST cloud morning writer (tools/MORNING_WRITER.md).
+#
+# Why here and not in the writer's own session: the Indian news sites (Economic Times,
+# Livemint, Moneycontrol, Hindu BusinessLine) refuse RSS requests from Claude's cloud
+# (only 13/29 feeds live there on 2026-12-21), but serve GitHub's runners fine (28/29).
+# No API key of any kind is used. Pushing data/pool.json does NOT trigger build.yml,
+# which only fires on data/claude-edition.json.
+on:
+  schedule:
+    - cron: '7 23 * * *'     # 04:37 IST daily (cron is UTC); off the hour to dodge queueing
+  workflow_dispatch:         # manual "Run workflow" to refresh the pool any time
+
+permissions:
+  contents: write
+
+concurrency:
+  group: guardian-pool
+  cancel-in-progress: false
+
+jobs:
+  pool:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install dependencies
+        run: npm ci || npm install
+
+      - name: Build pool (free feeds, no API)
+        run: node src/pool.js
+
+      - name: Commit pool
+        run: |
+          git config user.name "guardian-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data/pool.json
+          if git diff --cached --quiet; then echo "pool unchanged"; exit 0; fi
+          git commit -m "pool: $(TZ=Asia/Kolkata date +%F)"
+          for i in 1 2 3; do
+            git push && exit 0
+            git pull --rebase origin main
+          done
+          echo "push failed after 3 tries"; exit 1

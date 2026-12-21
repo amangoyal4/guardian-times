@@ -7,4 +7,4 @@ live.tmp.html
 # from disk on the build run, so it never needs to be committed — keeps history slim.
 public/briefing.mp3
 voice-samples/
-data/pool.json
+# data/pool.json is now committed daily by .github/workflows/pool.yml (cloud writer reads it).
