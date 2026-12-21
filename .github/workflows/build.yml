@@ -1,17 +1,26 @@
 name: Build Guardian Times
 
 on:
-  # NO-API MODE (since 2026-12-18). The Gemini content build is RETIRED — content is
-  # now written each morning by a Claude cloud routine (tools/MORNING_WRITER.md), which
-  # writes data/claude-edition.json and pushes it. That push fires this workflow, which
-  # assembles the page from Claude's content and voices the briefing with Gemini TTS
-  # (the only paid call — audio only). The old daily schedule + repository_dispatch
-  # triggers were removed so Gemini is never used for content again.
+  # CLAUDE FIRST (since 2026-12-18). Content is written each morning by a Claude cloud
+  # routine (tools/MORNING_WRITER.md, 05:30 IST), which writes data/claude-edition.json
+  # and pushes it. That push fires this workflow, which assembles the page from Claude's
+  # content and voices the briefing with Gemini TTS (audio only). Gemini writes content
+  # ONLY as the fallback below, on a day Claude has not published by ~08:00 IST.
   push:
     branches: [main]
     paths:
       - 'data/claude-edition.json'
-  workflow_dispatch:         # manual "Run workflow" / routine fallback — always builds
+  # GEMINI FALLBACK (since 2026-12-21). Claude is first preference. If the Claude
+  # routine has not published today's edition by these times (usage limit, GitHub
+  # access, any failure), the build runs the old capped Gemini content path instead
+  # (src/index.js ignores a claude-edition.json that is not dated today). The guard
+  # below makes these slots do nothing on a normal day, so Gemini content is spent at
+  # most once, and only on days Claude missed. Two slots because GitHub's scheduler
+  # can run late or drop a cron. Cron is UTC.
+  schedule:
+    - cron: '35 2 * * *'     # 08:05 IST — fallback if Claude hasn't published
+    - cron: '5 4 * * *'      # 09:35 IST — backup slot if the first was dropped
+  workflow_dispatch:         # manual "Run workflow" — always builds
 
 permissions:
   contents: write
@@ -34,16 +43,33 @@ jobs:
         with:
           node-version: '20'
 
-      # No-API mode (since 2026-12-18): the ONLY triggers are a push of
-      # data/claude-edition.json (the morning Claude routine) and manual
-      # workflow_dispatch — both must publish. The old once-a-day Gemini-quota guard
-      # is obsolete (there is no daily Gemini content build to dedupe any more), so we
-      # always build. Kept as a step so the deploy job's `needs...skip` wiring is intact.
-      - name: Guard — always build in no-API mode
+      # A push of data/claude-edition.json (the Claude routine) and a manual
+      # workflow_dispatch always build. A scheduled run is the Gemini fallback: it
+      # checks the LATEST main (the run's own checkout can predate a Claude push that
+      # landed while it queued) and skips if Claude's edition for today is there, or if
+      # any build already published today — so Gemini never overwrites Claude's paper
+      # and never runs twice in a day. When it does build, it builds from latest main.
+      - name: Guard — skip the fallback if today's edition exists
         id: guard
         run: |
-          echo "event=${{ github.event_name }} — building today's Claude edition."
-          echo "skip=false" >> "$GITHUB_OUTPUT"
+          event="${{ github.event_name }}"
+          if [ "$event" != "schedule" ]; then
+            echo "event=$event — building."
+            echo "skip=false" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          git fetch --depth=1 origin main
+          today="$(TZ=Asia/Kolkata date +%F)"
+          claude="$({ git show origin/main:data/claude-edition.json 2>/dev/null || true; } | node -e "let s='';process.stdin.on('data',d=>s+=d).on('end',()=>{try{process.stdout.write(JSON.parse(s).istDate||'')}catch{}})")"
+          built="$({ git show origin/main:public/health.json 2>/dev/null || true; } | node -e "let s='';process.stdin.on('data',d=>s+=d).on('end',()=>{try{const t=JSON.parse(s).ts;process.stdout.write(t?new Date(t).toLocaleDateString('en-CA',{timeZone:'Asia/Kolkata'}):'')}catch{}})")"
+          echo "today(IST)=$today  claude-edition=$claude  last-built(IST)=$built"
+          if [ "$claude" = "$today" ] || [ "$built" = "$today" ]; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            echo "✅ Today's edition already exists — fallback not needed."
+          else
+            git checkout -q --detach origin/main
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+            echo "⚠ No edition for $today yet — running the Gemini fallback."
+          fi
 
       - name: Install dependencies
         if: steps.guard.outputs.skip != 'true'
@@ -66,7 +92,7 @@ jobs:
           git config user.email "bot@users.noreply.github.com"
           git add public/ archive/ || true
           git commit -m "edition: $(date -u +'%Y-%m-%d %H:%M UTC')" || echo "no changes"
-          git push || echo "nothing to push"
+          git push origin HEAD:main || echo "nothing to push"
 
       # Upload + deploy ONLY on the fresh-build run. A "skip" backup run must NOT
       # deploy: it would create a Pages deployment for the day's ALREADY-committed

@@ -116,3 +116,6 @@ cap now — write every story at full depth.**
   Gemini key) assembles the page and the MP3 from it.
 - If `data/pool.json` has a thin section, it's fine to run that section shorter; never pad
   with weak stories, and never invent.
+- **Gemini fallback.** If no edition dated today is on main by ~08:05 IST, `build.yml`
+  publishes one with the old capped Gemini path instead. If you finish after that, still
+  push: your edition replaces the fallback (Claude is first preference).

@@ -298,10 +298,20 @@ async function localizeThumbs(videos, dir) {
 
 // Load the Claude-written edition if present (no-API content mode). Returns null if
 // absent or malformed, so the build cleanly falls back to the Gemini path.
+// Claude is FIRST preference; Gemini is the fallback. The file stays on main after each
+// day, so an edition dated before today (IST) is stale: never republish it as today's
+// paper — return null so the capped Gemini path writes a fresh one instead. That is
+// what the morning fallback in build.yml relies on when the Claude routine misses a day.
+const istToday = () => new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Kolkata' });
 function loadClaudeEdition() {
   try {
     const c = JSON.parse(fs.readFileSync(CLAUDE_EDITION, 'utf8'));
-    return (c && c.sections) ? c : null;
+    if (!c || !c.sections) return null;
+    if (c.istDate !== istToday()) {
+      console.log(`⚠ data/claude-edition.json is for ${c.istDate || 'an unknown date'}, not today (${istToday()}) — using the Gemini fallback.`);
+      return null;
+    }
+    return c;
   } catch { return null; }
 }
 
