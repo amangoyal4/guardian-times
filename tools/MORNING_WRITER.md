@@ -66,10 +66,42 @@ cap now — write every story at full depth.**
      1–2. Concrete; name the real sectors/companies/instruments. No filler, no advice words.
    - The first story in each section's array is its **lead**.
 
-8. **Mechanism of the Day** — one financial mechanism explained from first principles, tied
-   to a theme in today's news. Shape: `{ title, hook (one line), body (2–3 paragraphs
-   separated by blank lines), takeaway (one line), tier ("Foundations" or "Frontier"),
-   points: [ {n, l} × 3–4 ] }` where `n` is a short stat/word and `l` a one-line label.
+8. **The Knowledge Desk** — the paper's learning page. It must range across the whole world
+   of money, business and the economy, a different corner every day. (It used to follow the
+   lead story, which made it RBI-liquidity and market-plumbing over and over; readers found
+   it boring and repetitive. Do not let it drift back.)
+   **First run `node tools/knowledge-desk.js`.** It prints today's assigned subjects (a
+   14-subject wheel) and every Knowledge Desk item already published.
+   - **Mechanism of the Day** — one mechanism explained from first principles, **in today's
+     assigned mechanism subject**. Pick something genuinely interesting and non-obvious, the
+     kind of thing that changes how a reader sees the world. A link to the news is welcome
+     when it fits naturally (any story in the pool or the wider news, not just the lead); if
+     nothing fits, write an evergreen piece and let the hook say why it is worth knowing.
+     Never drag it back to the lead story. Use the suggested tier unless the topic clearly
+     belongs in the other one (Foundations = a core idea every reader should own; Frontier =
+     a newer or more advanced idea). Shape: `{ title, hook (one line), body (4–6 paragraphs
+     separated by blank lines: build it up step by step, carry one worked example through
+     with numbers, and say where the idea breaks), takeaway (one line), tier ("Foundations"
+     or "Frontier"), points: [ {n, l} × 3–4 ] }` where `n` is a short stat/word and `l` a
+     one-line label.
+   - **Things worth understanding** — exactly **2 explainers**, one in each assigned explainer
+     subject. Shape: `{ tag (the subject in 1–2 words), title, body (2–3 paragraphs), why
+     (1–2 sentences: why it matters now) }`.
+   - **What the consensus gets wrong** — exactly **3 myths**, from three different subjects on
+     the wheel, none from today's mechanism subject. Shape: `{ tag (one word), claim (the
+     common belief, as people actually say it), correction (2–3 sentences: the real mechanism
+     and a concrete proof point) }`. Beliefs competent people genuinely hold, not strawmen.
+   - **No repeats.** Nothing on the "already published" list may come back, even under a new
+     title or as a new angle on the same idea. The over-used topics are rested: RBI liquidity
+     and the money market, the FCNR / forex swap window, index inclusion, buyback tax,
+     closing auctions, the greenshoe, holding-company discounts, QIP / OFS pricing. Leave
+     them alone even on the banking or stock-market day unless something genuinely new has
+     happened.
+   - **Numbers on the desk.** Real-world figures (a company's margin, a tax rate, a price in
+     history) follow the hard rule: from a source you read, so WebSearch / WebFetch them. A
+     worked example may use plainly illustrative round numbers ("say a firm borrows ₹100
+     crore at 9%") as long as the text makes clear they are an illustration, not a fact.
+   - Same voice rules as the stories: general audience, no reader groups, no buy/sell words.
 
 9. **Audio briefing script** — a flowing ~6–8 minute narration for the ear covering the
    ~10 most important stories across sections, in a warm Indian-English anchor voice.
@@ -93,12 +125,14 @@ cap now — write every story at full depth.**
     "compliance": [ ... ]
   },
   "mechanism": { "title":"", "hook":"", "body":"para1\n\npara2", "takeaway":"", "tier":"Foundations", "points":[ {"n":"","l":""} ] },
+  "explainers": [ {"tag":"", "title":"", "body":"para1\n\npara2", "why":""}, {"tag":"", "title":"", "body":"", "why":""} ],
+  "myths": [ {"tag":"", "claim":"", "correction":""}, {...}, {...} ],
   "audioScript": "Good morning... Highlight one. ... Highlight two. ...",
   "chapterTitles": [ "", "" ]
 }
 ```
 
-11. Validate it parses: `node -e "const c=require('./data/claude-edition.json'); if(!c.sections||!c.sections.macro.length) throw new Error('bad edition'); console.log('ok', Object.values(c.sections).reduce((n,a)=>n+a.length,0), 'stories')"`.
+11. Validate it parses: `node -e "const c=JSON.parse(require('fs').readFileSync('./data/claude-edition.json','utf8')); if(!c.sections||!c.sections.macro.length) throw new Error('bad edition'); if(!c.mechanism||!c.mechanism.title) throw new Error('no mechanism'); if((c.explainers||[]).length!==2) throw new Error('need 2 explainers'); if((c.myths||[]).length!==3) throw new Error('need 3 myths'); console.log('ok', Object.values(c.sections).reduce((n,a)=>n+a.length,0), 'stories + full Knowledge Desk')"`.
 
 12. **Commit and push**: `git add data/claude-edition.json && git commit -m "edition (Claude): DAY" && git push origin main`.
     Commit only `data/claude-edition.json`, never `data/pool.json`. If the push is rejected
@@ -107,8 +141,9 @@ cap now — write every story at full depth.**
     the page with the normal layout, **voices the briefing with Gemini TTS (the only paid
     call, audio-only), and deploys to GitHub Pages** — live within a few minutes.
 
-13. Finish with a short report: DAY, how many stories per section, anything you dropped or
-    couldn't verify, whether the push succeeded, and the commit hash.
+13. Finish with a short report: DAY, how many stories per section, the Knowledge Desk
+    subjects and titles you used, anything you dropped or couldn't verify, whether the push
+    succeeded, and the commit hash.
 
 ## Notes
 - You do NOT build the HTML or the audio yourself — you only write

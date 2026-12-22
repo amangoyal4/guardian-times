@@ -361,7 +361,12 @@ async function buildFromClaude(content) {
   }
 
   const html = buildHTML({
-    ...buckets, market, mechanism, explainers: [], myths: [], library, managers,
+    // Full Knowledge Desk again: Claude writes the explainers + myths for free (they were
+    // dropped in the Gemini era only to save API cost). Missing/empty arrays render nothing.
+    ...buckets, market, mechanism,
+    explainers: Array.isArray(content.explainers) ? content.explainers.slice(0, 2) : [],
+    myths: Array.isArray(content.myths) ? content.myths.slice(0, 3) : [],
+    library, managers,
     audioScript, audioFile, chapterTitles, audioTiming,
     runTime: new Date().toUTCString(),
   });
