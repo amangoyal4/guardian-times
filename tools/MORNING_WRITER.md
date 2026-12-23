@@ -44,10 +44,25 @@ cap now — write every story at full depth.**
    each a list of candidates `{source, title, rawSummary, link, paywalled, isIndian, published}`.
 
 6. **Be the editor.** Across the WHOLE pool (not just one bucket):
-   - Pick the genuinely important stories. Aim for **~6 macro, ~6 sector, ~6 india,
-     ~5 global, ~4 compliance** — but quality over count; drop filler.
-   - **Sector and compliance route thin**, so hunt them out of the india/macro candidates
-     and re-file (a bank's strategy shift → sector; a regulator issuing a rule → compliance).
+   - Pick the genuinely important stories.
+   - **Story counts must fill the page.** Each section is laid out as a full-width lead
+     plus a two-column grid, so an EVEN number of stories leaves an empty slot at the
+     bottom. Always publish an ODD number per section (lead + 2, 4 or 6):
+     **Macro: at least 5. Indian Markets: at least 5. Sector: 5 (3 only if there truly
+     are not five sector-level stories). Global: 5. Compliance: 3 or 5.**
+     If a section is short, WebSearch today's news for another genuinely important story
+     rather than padding with filler, but never publish a gap.
+   - **Sector = whole industries, never single-company news.** A Sector story is about an
+     industry as a whole: sector data (monthly auto sales, cement or steel prices, power
+     demand, telecom subscribers, credit growth by sector), a policy, duty or tariff that
+     changes an industry's economics, prices or margins moving across a sector, or a trend
+     or consolidation involving several companies. **News about one company** (its deal,
+     acquisition, buyback, stake purchase, results, fundraise or share move) **goes to
+     Indian Markets** (or Global if the company is foreign), however big it is for its
+     industry. The pool routes sector-level stories thin, so hunt for them: re-file
+     industry-wide items from the india/macro candidates, and WebSearch for today's sector
+     data and industry policy news.
+   - **Compliance routes thin too**: re-file regulator rules found in the other buckets.
    - Drop daily tip-sheets, single-insider micro-trades, pure personal-finance how-tos,
      near-duplicates, and anything with no decision value. Prefer free (non-paywalled) links.
    - Avoid repeating a theme that ran the last few days unless there is genuinely new info
@@ -132,7 +147,7 @@ cap now — write every story at full depth.**
 }
 ```
 
-11. Validate it parses: `node -e "const c=JSON.parse(require('fs').readFileSync('./data/claude-edition.json','utf8')); if(!c.sections||!c.sections.macro.length) throw new Error('bad edition'); if(!c.mechanism||!c.mechanism.title) throw new Error('no mechanism'); if((c.explainers||[]).length!==2) throw new Error('need 2 explainers'); if((c.myths||[]).length!==3) throw new Error('need 3 myths'); console.log('ok', Object.values(c.sections).reduce((n,a)=>n+a.length,0), 'stories + full Knowledge Desk')"`.
+11. Validate it parses: `node -e "const c=JSON.parse(require('fs').readFileSync('./data/claude-edition.json','utf8')); if(!c.sections||!c.sections.macro.length) throw new Error('bad edition'); for(const k of ['macro','india']) if(c.sections[k].length<5) throw new Error(k+' needs at least 5 stories'); for(const [k,a] of Object.entries(c.sections)) if(a.length && a.length%2===0) throw new Error(k+' has '+a.length+' stories: use an odd number so the grid has no empty slot'); if(!c.mechanism||!c.mechanism.title) throw new Error('no mechanism'); if((c.explainers||[]).length!==2) throw new Error('need 2 explainers'); if((c.myths||[]).length!==3) throw new Error('need 3 myths'); console.log('ok', Object.values(c.sections).reduce((n,a)=>n+a.length,0), 'stories + full Knowledge Desk')"`.
 
 12. **Commit and push**: `git add data/claude-edition.json && git commit -m "edition (Claude): DAY" && git push origin main`.
     Commit only `data/claude-edition.json`, never `data/pool.json`. If the push is rejected
