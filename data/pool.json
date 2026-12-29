@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-28T02:44:45.867Z",
-  "istDate": "2026-12-28",
+  "generatedAt": "2026-12-29T04:36:13.872Z",
+  "istDate": "2026-12-29",
   "counts": {
     "macro": 16,
-    "sector": 13,
+    "sector": 15,
     "india": 24,
     "global": 14,
     "compliance": 2
@@ -12,57 +12,93 @@
     "macro": [
       {
         "source": "Economic Times",
-        "title": "Rupee, bonds eye quiet end to tumultuous year; oil in focus",
-        "rawSummary": "The rupee could trade between 92 and 93 this week as year-end activity slows. Bank dollar sales may limit losses, but oil prices and a stronger US dollar remain risks. Government bonds are expected to stay range-bound, although rising crude could revive inflation worries. Traders will watch India’s fiscal deficit and US jobless-claims data, both due December 31.",
-        "link": "https://economictimes.indiatimes.com/markets/forex/rupee-bonds-eye-quiet-end-to-tumultuous-year-oil-in-focus/articleshow/137094760.cms",
+        "title": "Wedding-season demand, strong domestic indicators to support industrial activity in coming months: BoB",
+        "rawSummary": "Industrial activity is expected to gain support from wedding-season demand and improving indicators, despite continuing tariff and global uncertainties. Recent GST collections, export growth, automobile sales and purchasing managers’ indices point to steady economic activity in recent months. November industrial production growth slowed to 2.8%, as manufacturing weakened and mining output contracted during the month.",
+        "link": "https://economictimes.indiatimes.com/news/economy/indicators/wedding-season-demand-strong-domestic-indicators-to-support-industrial-activity-in-coming-months-bob/articleshow/137127132.cms",
         "paywalled": false,
         "isIndian": true,
-        "published": "2026-12-28T02:12:39.000Z"
-      },
-      {
-        "source": "Economic Times",
-        "title": "Gold slips as Fed rate-hike bets dampen appeal",
-        "rawSummary": "Gold slid in Asia as inflation fueled Federal Reserve hike expectations. Ahead of Wednesday’s minutes, markets assigned an 85% probability to a January increase. Bullion fell for three weeks and was down over 16% this year, approaching its worst annual loss since 2013. Indian buyers stayed active as prices eased; Chinese trade was subdued, Japan’s inflation exceeded target for a fourth month, and other precious metals were broadly steady.",
-        "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-slips-as-fed-rate-hike-bets-dampen-appeal/articleshow/137094790.cms",
-        "paywalled": false,
-        "isIndian": true,
-        "published": "2026-12-28T02:11:51.000Z"
-      },
-      {
-        "source": "Livemint",
-        "title": "Policy Support, Easing Yields to Lift Japan Stocks Again in 2027",
-        "rawSummary": "Japanese stocks are expected to extend their rally in 2027, with government policy support and easing upward pressure on bond yields helping drive gains beyond a handful of artificial intelligence-linked shares.",
-        "link": "https://www.livemint.com/market/policy-support-easing-yields-to-lift-japan-stocks-again-in-2027-11798417103426.html",
-        "paywalled": false,
-        "isIndian": true,
-        "published": "2026-12-28T00:18:22.000Z"
-      },
-      {
-        "source": "CNBC-TV18",
-        "title": "Brent slips below $90; Oil falls as Trump focuses on economic pressure on Iran - CNBC TV18",
-        "rawSummary": "Brent slips below $90; Oil falls as Trump focuses on economic pressure on Iran CNBC TV18",
-        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxObHRhMWY4dGR0NDVOeUg1VVdRb1p3eDRQSDBGbzhZeFpHZ2RPTFZ4cjZNbENPWlJUQmJrVzRxRUU5Y0p1RWE3UmxnM1Y5bmFJSk9kNWVKNFpKMVpHZkNDRURORWM1aXVNejlLS3pMWWp2RUQteW1KMDl3cWVzcU5jN3hkcXE0ZElxd3FMTE1UWTA5OGJPUVQwZlZfOTFvSzd2ZVMtc2EyM0E5QWdiYnFDdmwzWFZfeVNfOUxQLVVGWVpFV3VxQ0pOU0JpSWRydjUtNThqM2lyTFVuZXU50gHiAUFVX3lxTFBPZWp6THFiYlIzSld5bkRtWjRLMnVVdnBaajlkbjVZeEkwcXk5bS1YLUZydlFhNGZkUmpiajNTNFZLM2FpRkxNOTZ3LXN5MTRVYjN2Um5pQnRyX184QTJnYkNGS0s2VTFkcUF0TWI0T29WRVF4TTU3Zm1fM1JLVFd5VzVhV3JDVkhDSTBuQTJtMnhFYjhWWmdMUXRDamdDQkFTQjdsM0I4X0Rxek5jYmd3OUtuVnVpUlFjZGE2R3gxYkVHYXEzSkNWaXV4dUlVa0k1R3lSeHFJaWNhNHI0LUFyV1E?oc=5",
-        "paywalled": false,
-        "isIndian": true,
-        "published": "2026-12-28T01:09:59.000Z"
-      },
-      {
-        "source": "Livemint",
-        "title": "Japan Life Insurers Revamp Products in Battle for Savings",
-        "rawSummary": "Japan’s life insurers are revamping their product offerings as rising interest rates and the growing popularity of tax-free investment accounts intensify competition for household savings.",
-        "link": "https://www.livemint.com/companies/japan-life-insurers-revamp-products-in-battle-for-savings-11798406831229.html",
-        "paywalled": false,
-        "isIndian": true,
-        "published": "2026-12-27T21:27:10.000Z"
+        "published": "2026-12-29T04:02:30.000Z"
       },
       {
         "source": "Hindu BusinessLine",
-        "title": "Inflation, forex reserve pressures to test RBI in 2027, say experts",
-        "rawSummary": "A key challenge will be preventing rising food prices from spilling over into broader inflation without unduly constraining economic growth",
-        "link": "https://www.thehindubusinessline.com/money-and-banking/inflation-forex-reserve-pressures-to-test-rbi-in-2027-say-experts/article71862159.ece",
+        "title": "Union Bank of India plans ₹10,000-crore infrastructure bond issue in January",
+        "rawSummary": "The planned fundraising comes amid rising borrowing costs and tight banking-system liquidity, even as lenders increase infrastructure-bond issuances",
+        "link": "https://www.thehindubusinessline.com/money-and-banking/union-bank-of-india-plans-10000-crore-infrastructure-bond-issue-in-january/article71867369.ece",
         "paywalled": false,
         "isIndian": true,
-        "published": "2026-12-27T14:53:15.000Z"
+        "published": "2026-12-29T03:42:13.000Z"
+      },
+      {
+        "source": "Livemint",
+        "title": "How to prepare your household budget for another year of high inflation",
+        "rawSummary": "With inflation expected to remain elevated well into 2027, salary increments likely to be uneven and borrowing costs rising, households will need to reassess their spending, investment targets and borrowing capacity to protect their long-term financial goals.",
+        "link": "https://www.livemint.com/money/personal-finance/how-to-prepare-your-household-budget-for-another-year-of-high-inflation-11798374527301.html",
+        "paywalled": false,
+        "isIndian": true,
+        "published": "2026-12-29T03:30:16.000Z"
+      },
+      {
+        "source": "CNBC-TV18",
+        "title": "India fund inflows may pick up in 2027 if crude oil prices fall, says EPFR Global - CNBC TV18",
+        "rawSummary": "India fund inflows may pick up in 2027 if crude oil prices fall, says EPFR Global CNBC TV18",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbEtxREpHeEZNSmxnbjJBMlJDZkVJN2hFYzh4V2NSVjNRVnI3TjRvY2ZFZkxtZ28yXzMtQWZzOFI4SEQ0SDJwMGJwS2pQdzhwd0tDZnJEakxrM1NCemNRQllIb09fMURxTnNmRUpyNEpGbGk4NDRIekU4VnRoVXczMGVkOHNfeHRlelJqUzhVemo4VlM4UllRa1ZFOWhWY2U2Z21keWUxX1ZydHI2ZW94MHl1RWVhWTMxTXU3REFhX1lrUHE1US1CaWhoSFNHSGPSAdQBQVVfeXFMTlBZUlcxU29LM1JFY3NOa1dNdlM0NkpJeFZwelUxLV84QzdnM3FwRkV1UGJaclp2T1ozU18xcmpTUmliMG01VzJ3bm5nd1JSdFA5Sl9TRDVZWWFrc25pWVNoSklTazRmQjk2S0RMUGVlMnBmNnI0YXRGTmtYRHBmQVNfQkp6b0dWMXlCaVg1ZHR4RThyREJWa09QeGZObmQxTmc1TUNjTGNQajhVdHJuYVhLXzBGTDBTQTdpNG9ESVlfUjFFSXNodWJwMGljZTFIckNnWGc?oc=5",
+        "paywalled": false,
+        "isIndian": true,
+        "published": "2026-12-29T03:27:50.000Z"
+      },
+      {
+        "source": "Hindu BusinessLine",
+        "title": "Bonds to be rangebound amid thin volumes",
+        "rawSummary": "10-year yield expected in 7.25-7.29% range after closing at 7.2736%; focus on oil prices above $90 and record liquidity deficit",
+        "link": "https://www.thehindubusinessline.com/markets/bonds-to-be-rangebound-amid-thin-volumes/article71867325.ece",
+        "paywalled": false,
+        "isIndian": true,
+        "published": "2026-12-29T02:56:31.000Z"
+      },
+      {
+        "source": "Hindu BusinessLine",
+        "title": "Rupee fell the most in six months on slower FII inflow",
+        "rawSummary": "Market participants cited a low-volume year-end backdrop and tighter liquidity as key drivers, with analysts warning the near-term resistance sits near 94.30 and downside support around 93.15",
+        "link": "https://www.thehindubusinessline.com/money-and-banking/rupee-fell-the-most-in-six-months-on-slower-fii-inflow/article71865755.ece",
+        "paywalled": false,
+        "isIndian": true,
+        "published": "2026-12-28T16:34:22.000Z"
+      },
+      {
+        "source": "Livemint",
+        "title": "Will household expenses rise in 2027? 5 factors to watch, including crude oil prices, food inflation and RBI policy",
+        "rawSummary": "Household expenses in 2027 could depend on five key factors: crude oil prices, food inflation, monsoon conditions, RBI policy and the 8th Pay Commission. Here is how these developments could affect household budgets, borrowing costs and purchasing power.",
+        "link": "https://www.livemint.com/money/personal-finance/will-household-expenses-rise-in-2027-5-factors-to-watch-including-crude-oil-prices-food-inflation-and-rbi-policy-11798468722750.html",
+        "paywalled": false,
+        "isIndian": true,
+        "published": "2026-12-28T14:43:14.000Z"
+      },
+      {
+        "source": "Economic Times",
+        "title": "India bonds hemmed in by oil risks, cash crunch",
+        "rawSummary": "Indian government bonds barely moved Monday as high oil prices and a cash squeeze kept traders cautious. Banking-system liquidity showed a 3.53 trillion rupee deficit, while Brent crude stayed above $90 a barrel. The 2036 bond yield was 7.2736%, following a six-basis-point weekly rise in the 10-year yield. Investors awaited state borrowing and Treasury bill schedules amid supply concerns and expectations of tighter rates after the RBI’s 50-basis-point hike.",
+        "link": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-hemmed-in-by-oil-risks-cash-crunch/articleshow/137111981.cms",
+        "paywalled": false,
+        "isIndian": true,
+        "published": "2026-12-28T13:24:44.000Z"
+      },
+      {
+        "source": "Livemint",
+        "title": "Debt mutual funds vs fixed deposits in 2027: Will higher bond yields make debt funds more attractive for investors?",
+        "rawSummary": "Debt mutual funds could offer attractive returns in 2027 as bond yields remain elevated and interest rates potentially ease. Experts explain how debt funds compare with fixed deposits, which categories investors can consider and the risks to watch.",
+        "link": "https://www.livemint.com/money/personal-finance/debt-mutual-funds-vs-fixed-deposits-in-2027-will-higher-bond-yields-make-debt-funds-more-attractive-for-investors-11798465542463.html",
+        "paywalled": false,
+        "isIndian": true,
+        "published": "2026-12-28T13:50:15.000Z"
+      },
+      {
+        "source": "Livemint",
+        "title": "8th Pay Commission salary hike impact: EY says 50 bps rise in revenue expenditure may derail 4% fiscal deficit target",
+        "rawSummary": "8th Pay Commission fiscal impact: According to EY report, revenue expenditure could increase by 30-50 bps of GDP in FY28 due to salary and pension revisions under the 8th Pay Commission. This could have an impact on the government's fiscal deficit target of 4%.",
+        "link": "https://www.livemint.com/money/personal-finance/8th-pay-commission-salary-hike-impact-ey-says-50-bps-rise-in-revenue-expenditure-may-derail-4-fiscal-deficit-target-11798464155651.html",
+        "paywalled": false,
+        "isIndian": true,
+        "published": "2026-12-28T13:33:08.000Z"
       },
       {
         "source": "Hindu BusinessLine",
@@ -71,99 +107,117 @@
         "link": "https://www.thehindubusinessline.com/markets/commodities/gold-may-rebound-40-to-5000-in-2027-after-sharp-correction-says-experts/article71861389.ece",
         "paywalled": false,
         "isIndian": true,
-        "published": "2026-12-27T13:21:01.000Z"
-      },
-      {
-        "source": "Hindu BusinessLine",
-        "title": "Cyber-attacks on Banks may lead to higher precautionary cash holding by customers",
-        "rawSummary": "Bankers say the central bank is keeping an eye out for the liquidity impact arising from the cyber-security incidents and system glitches, which could influence depositor behaviour",
-        "link": "https://www.thehindubusinessline.com/money-and-banking/cyber-attacks-on-banks-may-lead-to-higher-precautionary-cash-holding-by-customers/article71861975.ece",
-        "paywalled": false,
-        "isIndian": true,
-        "published": "2026-12-27T13:15:11.000Z"
+        "published": "2026-12-28T12:20:13.000Z"
       },
       {
         "source": "Livemint",
-        "title": "What will move Indian stock markets this week? US Fed minutes, IIP data, crude oil prices among key triggers - List",
-        "rawSummary": "Stock market this week: US Fed minutes, India’s IIP data and crude oil prices will be in focus in the final trading week of 2026.\\ FII flows and monthly auto sales numbers will also guide market sentiment on D-Street",
-        "link": "https://www.livemint.com/market/stock-market-news/stock-market-this-week-us-fed-minutes-iip-data-crude-oil-prices-among-key-triggers-for-final-week-of-2026-11798367769817.html",
+        "title": "India's industrial output growth slows in November as manufacturing, mining lose steam",
+        "rawSummary": "Industrial production growth fell to 2.8% from a revised 14.2% in October, as core sector growth slowed to 4.5%, weighed down by contractions in fertilizers, cement and energy output.",
+        "link": "https://www.livemint.com/economy/indias-industrial-output-growth-slows-to-2-8-in-november-11798438781181.html",
         "paywalled": false,
         "isIndian": true,
-        "published": "2026-12-27T11:09:56.000Z"
+        "published": "2026-12-28T11:07:35.000Z"
       },
       {
         "source": "NDTV Profit",
-        "title": "Stock Markets This Week: Oil Prices, Foreign Investors' Trading Activity, IIP Data Likely Drivers, Say Analysts",
-        "rawSummary": "Stock Markets This Week: Oil Prices, Foreign Investors' Trading Activity, IIP Data Likely Drivers, Say Analysts NDTV Profit",
-        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNUZNZUtMMEJMRUNranJNTG15c0RLeUozQXE4OVNTbXFNV1VFN3Q5emt6aS1KSVdRUDNpMEZZX0NBNWt1SXI0YkVaUGRPbHRfMXNCdlBydzlBRWZmZU5NRUxaSUJUWC1MbWNOeDN1ZEx4UGF4Q3lIQ1dWME5PVUxoVzBhQ1hWMnVBRmUtVk1vUk5mNVJWWmt4SUl0RHo0cHB5UzdldkdEZ2QxQnZkVnVmRUFIU0NIQ3FUT0F6ODBfZngzZ2lhZ3ZlNS1jLXdpcU85NWZvQzR0Yk9mYV9WNW5QdTZYbXHSAewBQVVfeXFMUEFQQWJrWlF4WWFVNmZoc2hZMVp1VnVfQzBPWXVQNE0za3g0SkZjbFNKUTlEcklZTUJHdExFcHM4RTZDR1RFSUNDNWdDSGtGVm5DZ252c2lFSmNaLXRGcm53QXA2aVhtVVBFQU1ENmlUd1JFOGptX1FFc2dKbF9nMW5wbHVTdi1CbHpaaTJiNWF2N2JyZmIyUEpNdUV0WEV1aW4tY1FWQ3pva3ZqVzJ5eGdNSEVuWUdnRm5UTDFEdjZ1WXBsOW1PTWF6Ry1YVGNmWmowcWJKVkM5NTZ0c2d0RzRTc1ZsaGNaem0xNkI?oc=5",
+        "title": "Budget 2027: Rent Or Buy In 2027? The Rate Hike Just Changed The Maths",
+        "rawSummary": "Budget 2027: Rent Or Buy In 2027? The Rate Hike Just Changed The Maths NDTV Profit",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOOHVEWGZBX2ZqZ093VGpPMjJTZU41Zmw1RWt0YXZvUmRRZGJOOG9uMnRaOWN5MURWX2tFelplUVo0RHdaOXJmbGhISENNOXMyUHhCU0J1MWZiWVdTU2VDZ2RtN0FPVUZUdDFwLW91MzZkb19SNEFlTlR3LTZkSmtESkFnc0dwWjNKdmtwYVRqMmZPUWlRN3h0NE5yNlFMbTJMdEZCRVZha1lCd3A4cFJuc0owRlpFV293TVE?oc=5",
         "paywalled": false,
         "isIndian": true,
-        "published": "2026-12-27T09:22:23.000Z"
+        "published": "2026-12-28T11:13:17.000Z"
+      },
+      {
+        "source": "Economic Times",
+        "title": "Economists peg India's FY27 GDP growth at 7.5%, see inflation averaging 5.3%: Ficci survey",
+        "rawSummary": "Ficci's survey projects 7.5 per cent economic growth and 5.3 per cent inflation this fiscal year. Industry and services are forecast to lead growth, while agriculture may expand by 2.5 per cent. Economists expect inflation to rise before easing, with the repo rate reaching 6.25 per cent by March 2027. Respondents warn import concentration threatens supply chains and urge domestic capacity, supplier diversification and strategic reserves.",
+        "link": "https://economictimes.indiatimes.com/news/economy/finance/indias-fy27-gdp-growth-seen-at-75-inflation-at-53-ficci-survey/articleshow/137105324.cms",
+        "paywalled": false,
+        "isIndian": true,
+        "published": "2026-12-28T09:48:45.000Z"
       },
       {
         "source": "NDTV Profit",
-        "title": "Gold Crashes, Copper Holds: How To Play Commodities Amid The Rate Hike Cycle In 2027?",
-        "rawSummary": "Gold Crashes, Copper Holds: How To Play Commodities Amid The Rate Hike Cycle In 2027? NDTV Profit",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYVRVck14amFjejBhV2JUdkswdTRMdUFqZ1R3VC1Zb2wwX2lrODU4WlVKZEZ2QzJUYUd3UmgwMFdYZkx0ZWVpTmthWHg2TTA0RE4tODVGWkFBVW5hYUwzVGpJcldUWHlnbWxjT25hVTJfT0l3SklBZXo2VFNJYnBlVjJMRERpZWNVYzRMcGR0TS1zR0JsTHRYRlN6dGcteHgzMHIxeWJkYTQxS0FjVThVUEN6MHJUWjlCOVhuTlo0NkprTl9u0gHMAUFVX3lxTFBpX1dwZjZsS2VqcHBpdW5fa052c3B1MU0xbnFkUFdjZGxvcGM5YTA5Q3FfX3lXZUM3cUkweTExSV9sTDl1cGRNdE9FSnRTTC1ES25oUTN6UVhxN0h5dlMtcjM2NlRsd3NTT3UtdFlBb3c0QW1Ybk1LRnRfbndqS2dnLVhCVnhrWUNSby1WSmh1RkxoVndMR0oxb2tURDR3UzNIUU54SGtQTmt4VzdZN1o5bzZVNnlhUGRZMVRfWVpzajYtZldJV1JDLW81Vg?oc=5",
+        "title": "India To Grow 7.5% In FY27, But Inflation May Breach RBI Red Line: What Ficci Survey Says",
+        "rawSummary": "India To Grow 7.5% In FY27, But Inflation May Breach RBI Red Line: What Ficci Survey Says NDTV Profit",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbUo4LTJ2V3Y5c3NDNVExWGpacU1YWFpqQUFsVDZtcVctbXc5ekhPWklUS1MyWURkX0xTV3YyTmgwbl9nSlJ4QWFQTGIxdlBBX09MbVJaa3Jac1FJSUtTM2hEOUFoSTlzTTFMZk1kZ1l5WkNRUGFZZUdJYXloa0VrUVZGM25WTDNWQVFUajdGemxPVzNnZUg4dzlxb3puME5oN3FQdzNEOUNKekZESWpsdUdTblQtekcwQW85dExNMnJ5b2VaaTBDck9n0gHSAUFVX3lxTE9ad29hWC1NUFJzT1hPelBSdk5SWTVzcFN4MERkUzQ5UnF4ZVoxLXRvS0hHSXJQalR0ZS1yTGZXWktsUDV3UTdZTF9zZXBULUktVWdVQ1dEZDgzQlhIMUpZY3ZwbEJVUW5nTVpsRFFzNnlHNWxMUDJZbXdPOXMtWnNVRXVrQVlickFuX1BSakt5THpnelBCQ0J2WHJiSnJSU1FBZWxFd09tNjZDLVhuTklHcVZIQTJMaHJnMW1XUGc5eHN5c2ZfN3o3Q3N1Uy1jX2JYdw?oc=5",
         "paywalled": false,
         "isIndian": true,
-        "published": "2026-12-27T08:41:42.000Z"
-      },
-      {
-        "source": "Hindu BusinessLine",
-        "title": "Govt to draw up action plan to boost FTA utilisation, plans month-long outreach from Jan 5",
-        "rawSummary": "From January 5 to February 5, the Commerce Department will hold workshops across key export clusters such as Tirupur in Tamil Nadu, Bhadohi in Uttar Pradesh and Ludhiana in Punjab, to help businesses understand tariff concessions, market access and overseas opportunities.",
-        "link": "https://www.thehindubusinessline.com/economy/govt-to-draw-up-action-plan-to-boost-fta-utilisation-plans-month-long-outreach-from-jan-5/article71861502.ece",
-        "paywalled": false,
-        "isIndian": true,
-        "published": "2026-12-27T07:39:50.000Z"
+        "published": "2026-12-28T10:46:31.000Z"
       },
       {
         "source": "Economic Times",
-        "title": "Flat market, wild year: The lesson 2026 offers for 2027",
-        "rawSummary": "The Nifty is down just 2.3% in 2026, but investors have endured war, an oil shock, inflation and a sharp market recovery. SAMCO Group founder Jimeet Modi outlines four key signals for 2027, the sectors with catch-up potential and strategies investors can use to navigate volatility.",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/flat-market-wild-year-the-lesson-2026-offers-for-2027/articleshow/137074927.cms",
+        "title": "RBI measures on debt to draw foreign money, lower borrowing costs for firms: Report",
+        "rawSummary": "RBI introduced a flexible route for foreign investment in corporate debt, removing investment limits and maturity requirements. NRIs, OCIs and overseas investors can buy eligible bonds without portfolio-investor registration. Foreign investors hold Rs 2.67 trillion in bonds, about 5% of India’s corporate market. Analysts expect gradual inflows, first toward AAA-rated issuers, while tax-adjusted returns could attract AA-rated buyers. Currency, hedging costs and liquidity will shape decisions.",
+        "link": "https://economictimes.indiatimes.com/markets/bonds/rbi-measures-on-debt-to-draw-foreign-money-lower-borrowing-costs-for-firms-report/articleshow/137104017.cms",
         "paywalled": false,
         "isIndian": true,
-        "published": "2026-12-27T04:30:00.000Z"
-      },
-      {
-        "source": "Economic Times",
-        "title": "India-EU FTA: Beyond tariff cuts, what the deal unlocks for Indian businesses",
-        "rawSummary": "The India–EU FTA is best known for its tariff cuts. Its quieter provisions on services, digital trade, intellectual property and customs may prove just as valuable.",
-        "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-eu-free-trade-agreement-fta-tariff-cuts-services-digital-trade-intellectual-property-customs-msmes-carbon-border-tax/articleshow/137059730.cms",
-        "paywalled": false,
-        "isIndian": true,
-        "published": "2026-12-26T10:35:15.000Z"
-      },
-      {
-        "source": "Hindu BusinessLine",
-        "title": "India's fiscal deficit seen narrowing to 4-4.1% in FY28, debt ratio to fall",
-        "rawSummary": "EY said in its report that the government would need to maintain a balance between expenditure priorities, public investment and debt reduction while continuing its medium-term fiscal consolidation efforts",
-        "link": "https://www.thehindubusinessline.com/economy/indias-fiscal-deficit-seen-narrowing-to-4-41-in-fy28-debt-ratio-to-fall/article71858399.ece",
-        "paywalled": false,
-        "isIndian": true,
-        "published": "2026-12-26T09:42:14.000Z"
-      },
-      {
-        "source": "Economic Times",
-        "title": "India-US trade deal: What India held on to",
-        "rawSummary": "India’s interim trade deal with the US is presented as a way to expand market access for exporters while keeping sensitive areas such as agriculture, data localisation and energy policy protected. It also argues that the $500 billion purchase figure is an intention rather than a binding commitment, while tariff concessions could support labour-intensive exports, investment and supply-chain diversification.",
-        "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-deal-what-india-held-on-to/articleshow/137053854.cms",
-        "paywalled": false,
-        "isIndian": true,
-        "published": "2026-12-26T05:03:13.000Z"
+        "published": "2026-12-28T09:00:23.000Z"
       }
     ],
     "sector": [
       {
-        "source": "Livemint",
-        "title": "Nifty today: Index below 20-DMA; Sudeep Shah sees downside to 24,600 if 25,000 breaks; bullish on Pharma, Private Banks",
-        "rawSummary": "Nifty prediction today: SBI Securities' Sudeep Shah said that the Nifty index has fallen below 20-DMA. If Nifty index falls below 25,000, the selling will intensify and the index may up to 24,600. Nifty has support in the range of 25,050 to 25,000 while 25,500 will act as resistance.",
-        "link": "https://www.livemint.com/market/stock-market-news/nifty-today-index-below-20-dma-sudeep-shah-sees-downside-to-24-600-if-25-000-breaks-bullish-on-pharma-private-banks-11798424810889.html",
+        "source": "Economic Times",
+        "title": "Gold and stocks turn volatile, but real estate stays strong: 3 property segments drive growth in 2026",
+        "rawSummary": "",
+        "link": "https://economictimes.indiatimes.com/wealth/invest/gold-and-stocks-turn-volatile-but-real-estate-stays-strong-3-property-segments-drive-growth-in-2026/slideshow/137127244.cms",
         "paywalled": false,
         "isIndian": true,
-        "published": "2026-12-28T02:38:59.000Z"
+        "published": "2026-12-29T04:03:11.000Z"
+      },
+      {
+        "source": "Financial Express",
+        "title": "December auto sales preview: 2W to outperform PVs; Maruti Suzuki volumes under pressure - The Financial Express",
+        "rawSummary": "December auto sales preview: 2W to outperform PVs; Maruti Suzuki volumes under pressure The Financial Express",
+        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSjJ2N3llSDh0SF9FUGN1dWg1d2VrQm85X0FkODJHMjREUS1WaW5hdjFEUnBTcHQyNXN4QlExQlV4QWNMVS16OTFZVGczQmVwdXFKOWpHeTI4cEdXTUVZWVZCZVduQ1pBQmdfc2NocUJuOXJqQkNSY2RVUVYxZjREZFlTRkF2anJ4Ul9BVU5lbG5ENEQ5R2xZNVNZdkhuTDk3anJ5OGx4TC1UT1Mzb01Pa0szV09YSFdDZDBfdGpBZU5VMGlSX1BBVVhfWFJOTTBVMkFRM1JRS2hvMDjSAeIBQVVfeXFMT3lHTkZndmxTeDdyVTZnUTNhcHBQUTBIUlBDUFpWTXN1ZW14c0hzX3NReGIyZm1GcFBxREJvREdIaTRYT21rakl1Z3hjeTR3Z3FwZllnVUtodkc0TWpRbV9fRVVraFh5cE41QXhEeXFKX1ptQ3JUZ2FBRlJBelhOa2dYVXBzcGhWazFWRkMyemRoTl9QZlF3X2E0QUd2WkNMaUNKQ2xWVzQxOEt3VXlURjdsRWFEVkZTVEttTWJEdVRYeU9UcnJHRmxMVlFmT2tkV2Z0MlFpT3kxbXNRMkxnWW16Zw?oc=5",
+        "paywalled": false,
+        "isIndian": true,
+        "published": "2026-12-28T13:38:39.000Z"
+      },
+      {
+        "source": "Livemint",
+        "title": "Nifty 50 prediction for tomorrow, Tuesday, December 29: Can Nifty reclaim 25,500 on F&amp;O expiry? Check expert view",
+        "rawSummary": "Nifty 50 prediction for tomorrow: The 50-share benchmark index rebounded from its intraday lows on Monday to close above 25,300, led by buying in banking, IT and realty stocks. Can the index reclaim 25,500 on Tuesday’s F&amp;O expiry? Experts share key support and resistance levels to watch",
+        "link": "https://www.livemint.com/market/stock-market-news/nifty-50-prediction-for-tomorrow-tuesday-december-29-can-nifty-50-reclaim-25500-on-f-and-o-expiry-check-expert-view-11798458342568.html",
+        "paywalled": false,
+        "isIndian": true,
+        "published": "2026-12-28T12:25:28.000Z"
+      },
+      {
+        "source": "Financial Express",
+        "title": "Telecom shifts: Vodafone hits 8-year high in active users but Jio slows to 21-month low - The Financial Express",
+        "rawSummary": "Telecom shifts: Vodafone hits 8-year high in active users but Jio slows to 21-month low The Financial Express",
+        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOU0lIeEg3N2MtWjYyQ1I5bUVBV1RETllpSnFBVkdDNVdxNHgxcGpLTzk4SGtwdHJsM3Y3SG5WaV9pVEs3eE5NN0U4c3RhZGtwVlBlamQ1TUIwb3cycnBtQUFnNDN4U0MyenUwa0ZxUkt0UVJxb053dVBuN19kZE5QQjJCY0RwUjV3ZnNYV0NLTjlLZ3hGMHNkTmhoTERiR19KWXVHV1RTR1U4Rmstd0VlQUZEQ3cwRmExemp0cG1NUDdycmJqMzUzc3NoSmJvTWFuRkNZb0p6a3dITzJXUktj0gHmAUFVX3lxTE1jejMxNDlFdTdXeElrQXlINU0wZkQ3VGZyX3ZjOE1lamN2LXE4RFJkcTlMZmR1blZIb2wteF8tZzJwdDdONlNybTB2ZjBGTDFTRS1mRlpUbmNiZVdmOFU2TEhGSWtyeE02dmJBMlM4aEdvTnNzYXliOFRGbkN5U3hjdXlzRHJER3MtYUd0YnpUZ1M2U3pCa013Z0dvOHdfa3VwQUIzTm5fb1hpQnlrd1FpdHl5N2FXb2JvYXhJZHlrRTU1M3EyTnc0TWFXYmsyUEhJWXZYUVJ1dWxCOVRDUmp2RTBpQ0Rn?oc=5",
+        "paywalled": false,
+        "isIndian": true,
+        "published": "2026-12-28T10:19:52.000Z"
+      },
+      {
+        "source": "CNBC-TV18",
+        "title": "PL Capital's Amnish Aggarwal sees opportunities in pharma, defence and export-oriented stocks in 2027 - CNBC TV18",
+        "rawSummary": "PL Capital's Amnish Aggarwal sees opportunities in pharma, defence and export-oriented stocks in 2027 CNBC TV18",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQc2d4aVhvNFFGRTFrNG0wdkhGMlo1T2V3d1VWdzFieFlacGRwZ0xuQldpWEtwNVJzWmJ3WXN1NTZmWF94RVlUQTRYcUd3WVY1VEMzQU5YV01wSlRYdXVLRnoxUURKMmNxb2lwX0F2aGFhRU1uYlNhZm5zR3FReWtQbmVZQkJXYld6RG5CNmNpVTZzanEzUV9lUHZzc1JZMkl6aHZaVjhHLTlNVTdqbTlWN0ZPZmszcXp5NjQtTEFZLVVaTjZENW5BQ9IBzgFBVV95cUxQTzBHOFpHamRoTEhpelkzRUNkZ3VTWWkxZDdIdW5LX1VyWmtYdEVoNzFhZGtCdGNfM0o3TDhLSy15bktfVk1OYnYxMjdCSllHQ1YwNTRsaG9vOU5KUFI3QUpVZ0RwU19yOXBUWDJFZUZkWk44RFlKdk93ZGRNS2pIdi0xUk5qTmVSNmQ5UnRCSWFBdlAyVEFqeTdERzlfV205a2hIWUt6TU5LSUNObXlOLWltbTJNRWd0NFdrVGtPRGEtOFQ1UVFXSkZzanJ0dw?oc=5",
+        "paywalled": false,
+        "isIndian": true,
+        "published": "2026-12-28T10:03:23.000Z"
+      },
+      {
+        "source": "CNBC-TV18",
+        "title": "US offshoring probe could offer buying opportunity in Indian IT stocks: Sandip Agarwal - CNBC TV18",
+        "rawSummary": "US offshoring probe could offer buying opportunity in Indian IT stocks: Sandip Agarwal CNBC TV18",
+        "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNVDVqTF9rYU91c3lqVUlfU24yZlVuNGxqSlRpOWdlVjhqcksyNFhlb192MGc2ZXRqbFBOVFZSb1R6eWNfelhTOTViZjF0cUh2Q3BIcmkzYWt0ODZrVE5UMEZNMEtLaUFqWUlwM2dXaWpNdmV4dUdjOHN6dVlwWWNVSE5ySTVJemxwVmxIRHhVcEV6b3h0NkQ4ZXRueDFqQk9NQ19vVzFpZXhDbVVfeTFWQzlMMkZDWDhvZml3MnpFRk1vSGxoN1Z1SmIwMnZVbEY3Y2JYWkEtSkhiRDkzdXNyemIyYkNhU3JESXB6THZLU1lzOS1wUFkyS3p30gHjAUFVX3lxTE5FdTdobEs2MXVTMjJDOVJBZnJ2WlFZUTVUeUJzOUVvbF95bXFKZ2pFblRJbnlnQjJBbHh1N3JQTXA1aEdvNEdLRDlhNDF2d0tvZHJuWXUxRFVLeUt0VmtDX21nQUlBVVdQNkRtdHhja01WX29XRVRjUWU0NnhMNnMtaE84ZVJvRHpkekxzQ09QTWxLSlQ5endvRi1ldzZ1UmNtM1NYeHBvcXU4dmJwQ3hJRG1YYVZ3UXBYMktDY1gweExtZGZCOEMtbXExd01zTFhRMGdGVzNCRFM0dUJzQVFhMFZn?oc=5",
+        "paywalled": false,
+        "isIndian": true,
+        "published": "2026-12-28T07:16:10.000Z"
+      },
+      {
+        "source": "NDTV Profit",
+        "title": "Video | Power Stocks Are Cheap Again, But Is The Next Rally Still Some Time Away?",
+        "rawSummary": "Video | Power Stocks Are Cheap Again, But Is The Next Rally Still Some Time Away? NDTV Profit",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdDdiczFqbFBoS3RKX0NGRWNUVmJCZjJJYjNqdzNMdnRfZjBJQW9NYkxHUGRKanM1X3ZEcHFlTWtPUmxWa3ZrLTkyeHFfelpjU1lBeV94ZTRvS29pUUR3ZmNQWEd2MTViYm9TOTZBVFJqRkE1V3VtS192dHJiMzFydEJzRmRMVGhURWdmNnl3UW9IdDUwV3NCcTN4UVZKUTNFNTNZMkNQU0ozR0dON0U0WlFyTXZwd2poUHpSUmZGMA?oc=5",
+        "paywalled": false,
+        "isIndian": true,
+        "published": "2026-12-28T06:56:23.000Z"
       },
       {
         "source": "Economic Times",
@@ -184,22 +238,13 @@
         "published": "2026-12-28T00:35:03.000Z"
       },
       {
-        "source": "Financial Express",
-        "title": "More digital banking outages loom as lenders bolster cyber defences - The Financial Express",
-        "rawSummary": "More digital banking outages loom as lenders bolster cyber defences The Financial Express",
-        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQzhiVE5VWUxwUE51ZEZvbzZ5VmlzSDhadGJUdGlZVTRUeUxTbzJnNkpVUWxZYjA5RUU0Y0tHTW13Q1VWdW5PZkJHekxBNjlzbFRkNzF4LXlNd0xZZmZvUmNnUDBYbVU4MmdqdEV3V09CMzBYZjJsVkRkWVNDMlNPZjFDTjEwTFB6a25TRldzazI2bGFLTUU4TXpJemVuT1dQRmJmeGFEcDJWdG9yakFPRTBJUE9EcVFlcGNaQU1pNkNqU1h4cnhiU1YtdUV1SFHSAdYBQVVfeXFMTUoxY2gzX0xvcndYcFo2UVlDamVxNUpXaGZlWm5pbzItZVBZVHMtVXFWdnktVDhlN3A3QnBVNVJXajJEaGx3Q3BveHBBdHNMSGpHQVZPaGU3cDlPWXVHUHoxYUd5dlE1bS1Nd0NYQXlSamRmUkpUZ0F2aWo3eE80cjZ1Z0pfdUxtY3ZKUTFpOVBueW1SSjhxV1BSR0F1ZTYyX0ZEMUNzbGZidkxidUh3bmMzemZ5QzRBSlVfN3ZBVVYwMzc5NGZZN3h4MnVQdFVYZFlqMjFCZw?oc=5",
+        "source": "NSE",
+        "title": "Availability ISIF Sector Rotation Long Short Fund NFO under Specialized Investment Fund (SIF) on NSE MF Invest Platform",
+        "rawSummary": "",
+        "link": "https://nsearchives.nseindia.com/content/circulars/NMF78234.pdf",
         "paywalled": false,
         "isIndian": true,
-        "published": "2026-12-27T11:51:07.000Z"
-      },
-      {
-        "source": "Livemint",
-        "title": "Nifty Pharma stocks on a high-dose rally! Laurus Labs, Gland Pharma and 6 others rally up to 163%; what’s next in 2027?",
-        "rawSummary": "Nifty Pharma surged 38.5% in 2026, led by Laurus Labs, Divi’s Laboratories and Gland Pharma. Gains were supported by resilient domestic demand, improving US generics profitability and opportunities from supply-chain shifts and weight-loss drugs.",
-        "link": "https://www.livemint.com/market/stock-market-news/nifty-pharma-stocks-on-a-high-dose-rally-laurus-labs-gland-pharma-and-6-others-rally-up-to-163-what-s-next-in-2027-11798361026015.html",
-        "paywalled": false,
-        "isIndian": true,
-        "published": "2026-12-27T09:25:14.000Z"
+        "published": "2026-12-27T18:30:00.000Z"
       },
       {
         "source": "Livemint",
@@ -209,33 +254,6 @@
         "paywalled": false,
         "isIndian": true,
         "published": "2026-12-27T08:31:46.000Z"
-      },
-      {
-        "source": "NDTV Profit",
-        "title": "Nifty 2027 Outlook: Survey Pegs Base Case At 28,500-30,500; Defence, AI, Banks Lead Top Bets",
-        "rawSummary": "Nifty 2027 Outlook: Survey Pegs Base Case At 28,500-30,500; Defence, AI, Banks Lead Top Bets NDTV Profit",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMlRJeGNMWXJPb0hkcjBYbUtWOWI5UFY0QlFtbU1FcWtIdjNiMHpHVzUtOGNBM0Q2SENYem8yaHA5X1c2T0J5Z0dzX2NtYm11bUNRNHZJZ3hjcVVFODJlY1NKSk5WZV81cWJWeTk5aVN1aWdCT3hlb3FuVDZWLWtZT05jWGd5TlF6WUhyZ3pjMGVDQ2VvWWFUQ29WNU54cDIwbURnSTR3Ym9yZFlNOElGQzVKRUNNWXRoaGhaa0Y1eUZuQ3NwVENaQ1E3djnSAdQBQVVfeXFMTnlSTkRMaUJuVjJJdV8yT0pIRHY0WWZtRmhvU1d5TTNvOWdSU2dzVGxrcFltQjdvRGgwMjlCQlZWY3ZQNUNSYVJZTGZ2OTZKV2RocmJQeHRzcW03ajZlWU9wRnNWd2ZPZDk0SGJCSk92cTYzTUFmeS1mbWtOcjAyVkZPSmJHUTdqbTNINmZEM3haYTJFY1dqSlRvUlZXRWE0X3VheWpIVGRwLXd5bHFzUTgtcG96NWl1NDJJZVJhNmZfaFpsSXlsQ0VBN3hvdW9ma3F0TmY?oc=5",
-        "paywalled": false,
-        "isIndian": true,
-        "published": "2026-12-27T09:01:05.000Z"
-      },
-      {
-        "source": "Hindu BusinessLine",
-        "title": "From generics to innovation: Indian pharma eyes high-value leap in 2027 amid global headwinds",
-        "rawSummary": "The transition marks an effort to move beyond India's traditional strength in affordable generics and establish the country as a global hub for pharmaceutical research, drug discovery and advanced manufacturing",
-        "link": "https://www.thehindubusinessline.com/economy/from-generics-to-innovation-indian-pharma-eyes-high-value-leap-in-2027-amid-global-headwinds/article71861410.ece",
-        "paywalled": false,
-        "isIndian": true,
-        "published": "2026-12-27T07:44:21.000Z"
-      },
-      {
-        "source": "Livemint",
-        "title": "Bima Sugam goes live. What changes for insurance buyers?",
-        "rawSummary": "Launched in beta, Bima Vahan allows buyers of new private cars and two-wheelers to compare insurance prices and coverage from 12 insurers without sharing contact details.",
-        "link": "https://www.livemint.com/money/personal-finance/bima-sugam-motor-insurance-car-buyers-11798351547498.html",
-        "paywalled": false,
-        "isIndian": true,
-        "published": "2026-12-27T07:11:50.000Z"
       },
       {
         "source": "Economic Times",
@@ -256,388 +274,388 @@
         "published": "2026-12-27T05:10:34.000Z"
       },
       {
-        "source": "NDTV Profit",
-        "title": "Indian Real Estate's 7-Year Boom Has More Room To Run, Jefferies' Abhinav Sinha On 8th Pay Commission Opportunity | Exclusive",
-        "rawSummary": "Indian Real Estate's 7-Year Boom Has More Room To Run, Jefferies' Abhinav Sinha On 8th Pay Commission Opportunity | Exclusive NDTV Profit",
-        "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNcV9WQ0N2aXFmNHNYMk05Qy00UG9qSkQ4SWdFTHBnUVdPa0M3WjFwU0JYUVhtLW9jZ0J5Z1VzYkt3ejNodGdkeFRyTUtvV1NJNjc1MDdpRXpTa0lXVGFqLTRIRGZXbjc1ZkRRZ2x6OG91U3Nrd2Q1TEZ5eWd1NVJGYmtkMmtKYzZoSUp1NDFWdjUyM1Zrd0tBTDR3V3JIR0Y1YnJZU0k3RXJSRlZMUXZrZkppRG80dVNuX2wzTjR4TFdTbUZ6LVZ4UDZCM3hqYUVLWG9aY3E5S0lTRVNoSGpMWERvTWFkd1JkaGhQc0NueVlob1ZpRjJiZGp0VGxFUkFrQ3QwZy1PSGMyZHdSRXpJdmVqd2hHZDRYeTBRUmRUMNIBpwJBVV95cUxNd2VrbTFpeUhuanFxellwUWF4OWdicXg0VVI4clU1WFVOZUFzT0JSZkdwUUJYcmJSZk9yY2pzVGZOYUtDX2xOMWJLS21nN0ZJTDIwSmJhWkdCeDFtY0Q4Yl9SeHRSRjBlMEFGWHNPWHBJTThoMWtfMUQ1dGQ4ZkhPZS05RVpHb3dtZDFYMEl5d0ZMMEU1c292QUNsSVQwUTFFTWRaZDY1eDVxbXBUTWFjWXd2MmlrY3VLOElBaWVoXzFoSjRfZW9WRnJQWktOZTRhaEtQem5sZ2l2WG0xLUhGcEg3TXJxVHBraGVfblpIZjNUTDZ4RU8wbnFia3Rta0hHeWN0X2NOaFBzR0dhZmFfY05HR203NGVhcEFVSlZIekFNaVdSZjRB?oc=5",
-        "paywalled": false,
+        "source": "Business Standard",
+        "title": "Ujin Pharma Ltd",
+        "rawSummary": "Ujin Pharma Ltd Business Standard",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWGJ1NHh6cmp1MGJNWWIwd29UTk1Sd0pJa0RubWN6X3FKWkxXY21Kc25tRlJfTTJ1N3d5R2lhaF94VGRjTDRHenBXdlNpR2dhNDMzNjZ5RU9lbHp2RG01ZmxEcTNMOHN0TTluZHdOTkYzd1gwbFRQWFp0ZkxJY0FDYnFrU2hacW8?oc=5",
+        "paywalled": true,
         "isIndian": true,
-        "published": "2026-12-27T04:30:08.000Z"
+        "published": "2026-12-28T10:00:00.000Z"
       },
       {
-        "source": "Livemint",
-        "title": "US markets today: Lockheed Martin, Boeing, RTX Corp and other defence stocks in focus after Trump pauses attack on Iran",
-        "rawSummary": "US markets today: On Thursday, Lockheed Martin gained 0.68% to close at $624.79, while Northrop Grumman advanced 0.63% to $582.24.",
-        "link": "https://www.livemint.com/market/stock-market-news/us-markets-today-lockheed-martin-boeing-rtx-corp-and-other-defence-stocks-in-focus-after-trump-pauses-attack-on-iran-11798424229119.html",
+        "source": "Economic Times",
+        "title": "US stocks drop on China bill jitters, Cuba strikes; chipmakers fall",
+        "rawSummary": "U.S. stocks fell Monday as proposed Chinese restrictions on advanced chip exports weighed on technology shares and cooled AI-related trading. Nvidia, Intel and Micron slid, while rare-earth companies rose amid renewed Washington-Beijing tensions. President Donald Trump said he would allow legislation limiting China’s access to advanced chips to become law despite diplomatic risks.",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-drop-on-china-bill-jitters-cuba-strikes-chipmakers-fall/articleshow/137116007.cms",
         "paywalled": false,
         "isIndian": false,
-        "published": "2026-12-28T02:40:06.000Z"
+        "published": "2026-12-28T16:01:10.000Z"
       }
     ],
     "india": [
       {
         "source": "Livemint",
-        "title": "Big Four brace for audit churn, AI-led consulting reset in 2027",
-        "rawSummary": "A record audit rotation, growing pressure on businesses to demonstrate returns on AI investments and rising demand for corporate restructuring and cyber resilience are set to reshape the professional services industry. Smaller rivals and private capital-backed firms could intensify competition.",
-        "link": "https://www.livemint.com/companies/news/big-four-audit-professional-services-firms-ai-led-consulting-reset-2027-11797428373403.html",
+        "title": "Chief Financial Officer of Vedanta Oil and Gas steps down - Who is Arpit Mundra, and why did he resign?",
+        "rawSummary": "Vedanta Oil and Gas CFO Arpit Mundra resigned on December 17 and will leave after business hours on December 28 to pursue opportunities outside the group. The company has not named a successor. Mundra joined Cairn in 2022 and brought more than 27 years of finance experience.",
+        "link": "https://www.livemint.com/companies/people/chief-financial-officer-of-vedanta-oil-and-gas-steps-down-who-is-arpit-mundra-and-why-did-he-resign-11798518307473.html",
         "paywalled": false,
         "isIndian": true,
-        "published": "2026-12-28T02:30:08.000Z"
-      },
-      {
-        "source": "Economic Times",
-        "title": "Rupee likely to navigate global storms with resilience in 2027",
-        "rawSummary": "After a turbulent October in which the rupee weakened, it recovered in November to rank among Asia’s top performers. Analysts expect further strength in 2027, pointing to supportive domestic conditions, capital flows and trade relations. Yet the outlook is not without risks: changing sentiment toward artificial intelligence investments has shaken markets and affected investor behavior, while crude price swings and equity market moves could still influence the rupee’s trajectory.",
-        "link": "https://economictimes.indiatimes.com/markets/forex/rupee-likely-to-navigate-global-storms-with-resilience-in-2027/articleshow/137094292.cms",
-        "paywalled": false,
-        "isIndian": true,
-        "published": "2026-12-28T01:39:02.000Z"
-      },
-      {
-        "source": "CNBC-TV18",
-        "title": "Cyient DLM shares in focus after profit, margin guidance cut; JPMorgan sees 43% downside - CNBC TV18",
-        "rawSummary": "Cyient DLM shares in focus after profit, margin guidance cut; JPMorgan sees 43% downside CNBC TV18",
-        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRUFJZ05nX2NwaTNCQTZSM3N4Vlg3YXdIZ2hwUkp3SHlEOWx2V3JuR0hRdVdIR0o5YV9oeFJ5SG5EbUlXVm1ZVGhFbnp2QUZTdHBQcEFORXdMRGxSMEFhN3dxS3dtZU1hd1hwZFZKcmVBODVlV3JVU3JGZWQyNGl6MURrVy1UTjVzZFVvemlodHhvMFFTYVdUR2Y2ZEt0dUIwbDlidEppdzNTUS10STNod05FT0VHMGYzTG4tVGs1UEtpV0pyVWNWTTlLcVpiamlQWjMzVXJ30gHbAUFVX3lxTE1RX253TU1rR0tmSkUxZGJTb29lM1BaQWtDNW1SMjNLenZITXlZM183QWh0WUZlMGF2bDE3eUpXYjZBc1UycEcwcEpCLURZRzQ5Vl8yM3kyUVRhQWxyTlUyakRBNzBEVWZxeFNON0R2OWdRMGpKZ3JTbUx2Q2RzNlAtUThmdXJXemtJaVBpVVpGVThmMXhLcGJ3a0VlZzlqMjZrZEJhZ0NrejhOX2YwZTktUElmNlJ3b2ZiUDB3LTRzNUU2Sm5vSnlUbm5tOWsyWXpja21ESFJxY05mMA?oc=5",
-        "paywalled": false,
-        "isIndian": true,
-        "published": "2026-12-28T02:30:34.000Z"
+        "published": "2026-12-29T04:33:26.000Z"
       },
       {
         "source": "Livemint",
-        "title": "Bank holidays this week: SBI, Axis Bank to be closed on these days from December 28 to January 3 | Check full schedule",
-        "rawSummary": "Banks across most parts of India will remain open for much of the week from December 28 to January 3, with closures in select cities for regional observances and New Year's Day. Here's the state-wise holiday schedule and the banking services customers can access.",
-        "link": "https://www.livemint.com/money/bank-holidays-this-week-sbi-axis-bank-to-be-closed-on-these-days-from-december-28-to-january-3-check-full-schedule-11798423780445.html",
+        "title": "Two CFO resignations in a single day at 2 Vedanta Group companies – Vedanta Aluminium Metal and Vedanta Oil &amp; Gas",
+        "rawSummary": "Vedanta Aluminium Metal and Vedanta Oil &amp; Gas have reported two resignations on the same day. According to an exchange filing by respective companies, CFOs of both the companies have resigned.",
+        "link": "https://www.livemint.com/companies/two-cfo-resignations-in-single-day-at-2-vedanta-group-companies-vedanta-aluminium-metal-and-vedanta-oil-gas-11798515926938.html",
         "paywalled": false,
         "isIndian": true,
-        "published": "2026-12-28T02:22:37.000Z"
+        "published": "2026-12-29T04:01:49.000Z"
       },
       {
         "source": "Economic Times",
-        "title": "Four blind spots for investors in Indian stocks in 2027",
-        "rawSummary": "India’s equity market has lagged peers despite growth, as currency weakness has reduced relative returns. AI could disrupt India’s software exports and outsourcing services, which depend on routine, hourly work. Job losses may curb consumer demand and weaken borrowers’ repayment capacity, creating risks for banks and businesses. Carbon rules, weak monsoon rains and mineral supply disruptions may constrain manufacturers, rural spending and clean-energy expansion.",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/four-blind-spots-for-investors-in-indian-stocks-in-2027/articleshow/137094161.cms",
+        "title": "Union Bank of India eyes $1 billion infrastructure bond sale, bankers say",
+        "rawSummary": "Union Bank of India is preparing to raise 100 billion rupees through infrastructure bonds next month, building on a previous 70-billion-rupee issue that offered a 7.94% annual coupon. The longer-term instruments help banks fund projects over matching tenures. Indian Bank and State Bank of India have also tapped this market this fiscal year, while lenders anticipate issuance exceeding last year’s 330 billion rupees despite higher rates and tight liquidity.",
+        "link": "https://economictimes.indiatimes.com/markets/bonds/union-bank-of-india-eyes-1-billion-infrastructure-bond-sale-bankers-say/articleshow/137126908.cms",
         "paywalled": false,
         "isIndian": true,
-        "published": "2026-12-28T01:20:48.000Z"
+        "published": "2026-12-29T03:51:01.000Z"
       },
       {
         "source": "Livemint",
-        "title": "Axis Bank reports cybersecurity breach, says operations, customer services unaffected; joins list of affected lenders",
-        "rawSummary": "Axis Bank has disclosed a cybersecurity incident, joining a growing list of Indian lenders to report such events in recent weeks. While the bank said its operations and customer services remain unaffected, it has yet to disclose details about the incident.",
-        "link": "https://www.livemint.com/companies/news/axis-bank-reports-cybersecurity-breach-says-operations-customer-services-unaffected-joins-list-of-affected-lenders-11798420120292.html",
+        "title": "SBI restores digital banking services including YONO, UPI after hours-long outage amid cybersecurity incidents | Details",
+        "rawSummary": "State Bank of India in the early hours of Tuesday announced that it has restored its digital banking services including YONO and UPI after reporting tech outage for several hours. The outage came amid a spate of cybersecurity incidents affecting several banks.",
+        "link": "https://www.livemint.com/companies/news/sbi-restores-digital-banking-services-including-yono-upi-after-hours-long-outage-amid-cybersecurity-incidents-details-11798514806291.html",
         "paywalled": false,
         "isIndian": true,
-        "published": "2026-12-28T01:16:29.000Z"
-      },
-      {
-        "source": "NDTV Profit",
-        "title": "Eternal Or Swiggy? Here's Why PL Capital Prefers Zomato Parent Over Its Rival",
-        "rawSummary": "Eternal Or Swiggy? Here's Why PL Capital Prefers Zomato Parent Over Its Rival NDTV Profit",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQVYwQUZERVVCLVNjWmp0X3lod1B2LTEyMHctUXdpNWtYQ3RWSzcyVWFrT3hpRWhtamtDWTg3c1dVUzlqTlI2a1VKbk5uNUJtWU1JVGpMQVJMNVdfNFQwNUw3aFEwV2dyS0EzTi1LeVR4bnNET1A2WHdITjh2NWZGRXdVeXlVMThNSS1YdGdvXzc2bktwa2JIYnhQb3lWcXJuOTNnbzZrN2g2REJLdFBFT1dJNEN4NDYxNm5F0gHDAUFVX3lxTFByb2s4Z19oR1FSVUNjMGpCbTl5d2hDYnFQQXlKY3F3RS0wR1dfUnJROWdiMmk0YlJZWW1DVHRrV2N6VmVfM0E2RllIdTRsZHlFdTBhSnY1R191Mi1vZ0MyYjNvTmhaRnlvTUlrNVJDbHhQcDd2aEFxMTY2alRKbFZJOERmbXo2Z093VVh1OUxqSkJTZXk1QVRVN0dOVHV0YUgtajlUOF8yOS1FbDhBXzdnbk1qX3ZHd2l5ZldYYVJwNGlwSQ?oc=5",
-        "paywalled": false,
-        "isIndian": true,
-        "published": "2026-12-28T02:16:18.000Z"
-      },
-      {
-        "source": "NDTV Profit",
-        "title": "30% Upside In Bajaj Auto? Nirmal Bang Gives Two-Wheeler Maker Its Fourth-Highest Target Price Yet",
-        "rawSummary": "30% Upside In Bajaj Auto? Nirmal Bang Gives Two-Wheeler Maker Its Fourth-Highest Target Price Yet NDTV Profit",
-        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWWVHZ3VRTmlUWUYxcHhnb1MzY0QxV2RINDVDMmRRNGN4bXgyUGE4Ni10U0xEb3Zma0FzcVV3V2x6cDFadGd4UmtmeWt6bjFzQUFya0VHU21nUXlNSlU3ZVpPd3dTdDVoU3p0Q0dfQmJlRVF3YnE5bTNpQXY1Q0I5a1N6WnlBenN4dFJ1eDA3WjJubEl4V1JrbDNpRU5CNWY3X19DUVN3c2JfOENvT0p6VVh5UVVlVTJXdHJNMWlmYUxBZ0VubVZuYlZDV2had9IB1gFBVV95cUxPOG9UaFJCLXk0VmJzaUFFejc2YkpOTXJCbWtQMllCZ1FIOGprMVFOMjRwUmlXYVBGRGFIZTdJbWNTVGJvLVl4VnRrQm1rVmtIdVpYZ0R3SmJzN3pYcHNtWmxGamVpZ2ExVS1MM2VFN3dfR3Zrdnd0ZVJmQk4tZ2EtN3hrUExPWVZ3TUUxT3JRYUtyUmtfVUJYY2pHc3lyOTZaOC1sYzl5ZTZhckh1Ul9zV29INEVVM2dPSWNTdGRzdEU1Zk1RVGVqbWtJNTdmdk5VYjhmMjR3?oc=5",
-        "paywalled": false,
-        "isIndian": true,
-        "published": "2026-12-28T02:13:09.000Z"
-      },
-      {
-        "source": "NDTV Profit",
-        "title": "Budget 2027 Expectations Live Updates: Income Tax Relief, New Tax Regime, Standard Deduction And More",
-        "rawSummary": "Budget 2027 Expectations Live Updates: Income Tax Relief, New Tax Regime, Standard Deduction And More NDTV Profit",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRWRLN2VMOHZPRFYzQVhsLXB5MndtQU5DRnJGR0c0MHlIbE9RZ1pvUmxQNFVlYXdQbzBQTW5pMEFwVXptdmNMLTB4Ykhyc0dkaVBMXzF2a1dxY2pqR1dMYjNFZUQwTWpIZTJ5QnVIckZILVNzc2h0cWVOZThJU3RXU19ZejVQWjNPR0R3RnRTdFlOSFA4UW5LbjBtQ0RtRmRSSlBiUFpuUzVwakpCYTdNU0xLakE2SHc2Z3fSAcIBQVVfeXFMT0JqaE56TkNQSjZpbXpaVVVjTE1LUUxaTVZrZU1Hd1FsNFRhVUZqcFYtX2tuSXRyQ2hvcHFnbV9rNXh5NGpRdllEVDZlNGlkcWxWYXRadkJ0T3B4V01ZT3AzVWk5dnU4WU5rM0lwd0lzQkdoTjJIc2VQczNJblhtZFRhNEROYldRTFBCVThXVUZHbjUxZGZPR0NiYjVDWndNWWp4b2RySmhqcW9hSGpEQzgyRXRZTVZoajBYNzB4SWFqR1E?oc=5",
-        "paywalled": false,
-        "isIndian": true,
-        "published": "2026-12-28T02:02:16.000Z"
+        "published": "2026-12-29T03:40:28.000Z"
       },
       {
         "source": "CNBC-TV18",
-        "title": "Gold, silver prices: Key global cues investors should track this week - CNBC TV18",
-        "rawSummary": "Gold, silver prices: Key global cues investors should track this week CNBC TV18",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUmNFNXJjWGprNGlIQVFFU0tQeUJZNWRiRWlmWW1saE1DT2NJRVJmeGpkS1ZtQzJ3SzhUOXJreC02Q0JxenJBR3hCNksySm1KZVlqSk1SeDRFWEg4eHBZVTlJZkRDTGVIM2JEejVDU3hERGRzaU05U1RVc3dMdjdXUGQxYndVbnE1S2tDM24yWnBEb0JNWmpXV05OTjhfdG1BUkJod29Pb0hBQlRSYm1udnFibkJvdDRTYWtVTUFjRnJNd9IBxwFBVV95cUxQNm1uYVFQX2NkVVhhTDRGUm5vcHhpOHExMk54bFVGV0VlWW1WV2pmT3lFdGVpX1cyUWVqRWhHb0lOVm40OWwzUnZaZmdBVXZvc2xHcnd6eDdlSnQ0Skw1dWlrdnREdnhKU0RqOXV6LXppUDBwMTYzTmMzbHFyVTFmUE95dFVNWlVSVXQ5TFd0OGpPalBpNzF4dVlPM0FnQTFPQXJXaVZnNVRlTVY0NU1UY3pCZ01kY3ZVUWxpZVU1X2l2cWVMNFU0?oc=5",
+        "title": "Pharma stocks rally 37% in 2026, outperform Nifty; Can earnings justify rich valuations in 2027? - CNBC TV18",
+        "rawSummary": "Pharma stocks rally 37% in 2026, outperform Nifty; Can earnings justify rich valuations in 2027? CNBC TV18",
+        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNUlRhVzU5MnlyZk9OcGRPUnNkLV9YbHNzUjBXbWVaMmk4ZThFQk5XSGRRRm9YV2taaEFFdE5EV0I4ZjhnamtVSzNvR2NlYkpFdjNfaVMtN1A1dzZHVTNhV0xKQktwOVpRVzZQQ3ItdU04M3pqS0NTNWhkb1JGb1pNc2dWckJlejRhbHlMQ0VJTkViaFFPWWxiSFdCVnJBZHc5UXhZMHlublA5STJ5WlFGVE8tRzE2V1ZXZ0k3a2NXeVdsTGtKR3NOQlVid2UxNXE2OU1wZndaNWlsMUE1SWFENDVjdDNMcDZaMFBB0gHwAUFVX3lxTE4zLTdGemVMTEIwRU1LejhMQzJyak90S3N3dEhQWktGQUN6VmNuYnd3Q2ZqV0VKX2JmN1VzOGVPS3BRM2VXS3ltNENvVEFxdjFKR2xZaEhPVFp2QzJEQ3RVa0Y5MzFEWGJFNldfaWZNMnRSTFhUeEctS21EMXJ1cTcwTy1Rbkd2NUVMVlhBMFFzOWZ6WG5SVm9oOVZtVnRzQWFBeWN0SjRyYzNlUDk0U1hrSXlpTDZBTi1lSFdkeUExRWpVdUZIeFlubG0xLW9KM0ZLRFVVbk1xZjloOVRIX0Q3cWF2MU9WT2prcERCV05mcg?oc=5",
         "paywalled": false,
         "isIndian": true,
-        "published": "2026-12-28T01:57:01.000Z"
+        "published": "2026-12-29T04:30:46.000Z"
       },
       {
-        "source": "NDTV Profit",
-        "title": "Gold Rate Today In Maharashtra, December 28: Check 18K, 22K And 24K Gold Prices In Mumbai, Pune, Nagpur And Other Cities",
-        "rawSummary": "Gold Rate Today In Maharashtra, December 28: Check 18K, 22K And 24K Gold Prices In Mumbai, Pune, Nagpur And Other Cities NDTV Profit",
-        "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQTEZuV1ZHejg2NnZsZkVjbVRqRDFKWUg5VWd5MEpHU083NE9MM0VxV2hqZXVxWURwT3BfRWlyTGZkZmM1NDFPLVgzYl8tX3prbVJZQURpVlBSdmNFdzRXMEpzZUFsLUFaczZCOVVfUjE0LWJBNnY0Z0ZjbXFiZ1BTdWJDNTlYTnd6TWhTSGhPYUxsRUJ6dHR0NURhUFJMSTlnQVh5R3VaQXdhZmtxSEx6MTdZQUFzbkRpVWlvTWs1cGFUdVpIV2E5RGFKM0ZqLXQ2TlhmUEpjbW9fMThQUzdpV1N5cmhib3FJYm9mZ28wOFfSAfgBQVVfeXFMT1FlQ3NIZm0zcEo5Q2d1SWU3UTJoNUhUMVgxWTVyZGI5aE5XUkROM0luSUZmbl9Gd3FTRVREWlp6UEtLeTdNS0wyTlF4eGQ1M2lUazNoRFozSS1qeHBHaThSM0NLX3YtTzdmQWh6YnZtT3d3bnZGMkpzX2ZwNWlRSy1lekJvOGFKUUZLRThGal9vSHo5MXpFOHNiX2FCZmp3Z2hETzNxMXYxMjR3bEJHMGRiYlJHTXBWelRxOVpZRGUyWk1KVHRvTFRFSnpueG5ralg0cVFLeW9acEEtS05XLUhqMGg1NktBM1ZGVlEtQTdjRjRGZE1IQmQ?oc=5",
+        "source": "CNBC-TV18",
+        "title": "Gold lending outlook hinges on Q3 earnings as IIFL Finance, peers face pressure: Marketsmith India - CNBC TV18",
+        "rawSummary": "Gold lending outlook hinges on Q3 earnings as IIFL Finance, peers face pressure: Marketsmith India CNBC TV18",
+        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQmwzM1UxRDgwaTE0bHpOZ1R2b3JrX1djdUxpa0tvRzNLM3lxWDZkNTB2RG93VkJ4cGRyT0J2TVRZVmNLY19Wd3haeXFmZGtkSTE1OGg4eVBRTFlOcUszdmZjYkFVQW1kSEVOSndYR0hONGhsejNSN2VfOGdWM1hHNlFMLWVObVBZQWlNSGp3RklpYlFlYmNTOTNVV1J0ZWtTQWxtalhxb1NHZTdYeDYxcnNyVWlkT1NuV0hZY0txR1FJMF9JZjJ6UWtxeE5TeDAtR2dDYlAxY0tzT2N5Sl9UbNIB5gFBVV95cUxOeEl0X2hvZEZobVBNTElTV2VJd2ZISWs5c2p5VURfZ1p6d2NQdU9ZXzRhV2dIeFB2WjNpVlZTSFJWRjFTS0cyYzJrajhJS0R6OV8tS2RhZ0RnTGxLWURhWGpPRV9SalJyWUZWdXZmT0dBSmswVUxKNGRfdkhtLVR4d2lNbXRXOXRTcnZFclFNeHM3Z3prUmlSQ0FJZ3hramlXQ3o0T25Zc0FIS2hGSng5RW5NMllYUmlPMHRfYkk2NlNZM0ZZSERDOHFycWF1QW8zTmpMN1FrMnZQMFJvZUFNZWpWelg3QQ?oc=5",
         "paywalled": false,
         "isIndian": true,
-        "published": "2026-12-28T01:40:41.000Z"
+        "published": "2026-12-29T04:24:31.000Z"
+      },
+      {
+        "source": "Livemint",
+        "title": "Dividend, buyback record date today: Can Fin Homes, Vedanta Aluminium Metal - Details",
+        "rawSummary": "Dividend, buyback record date today: December 29 is the record date for Can Fin Homes’ ₹8.50 interim dividend and Vedanta Aluminium Metal’s first-ever ₹3,400 crore buyback",
+        "link": "https://www.livemint.com/market/stock-market-news/dividend-buyback-record-date-today-can-fin-homes-vedanta-aluminium-metal-details-11798512838855.html",
+        "paywalled": false,
+        "isIndian": true,
+        "published": "2026-12-29T03:21:58.000Z"
+      },
+      {
+        "source": "Financial Express",
+        "title": "Info Edge flags cybersecurity incidents at Jeevansathi, Zwayam; says no impact on Naukri - The Financial Express",
+        "rawSummary": "Info Edge flags cybersecurity incidents at Jeevansathi, Zwayam; says no impact on Naukri The Financial Express",
+        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTE41TWFyUDJzRlNUdEUyZ2g0ak1vSkEzWHRpNFJITGkzU050OElMc01hOHNRVHBEMlY4eXVGRi1XakU0YXU3MjdGd28xUTRoOHU2R0o2Y21XcGVXWlVXemJyaW5VOFNUT0R6ZzBDdXBvMURqak5sT19mNm1vcHl4V2Q3Mzl5bTc2QkRzZkNoSmJXTHV6ejZEeWdORmpZeTVjc0gtQ2lhV1pTUl9pWnpPdTFMMW1wRnphYkp2V1E1VDQxaU9PRFZwel9VSEZPcUdJdkNYVUxZdHRNSVpZYkg40gHmAUFVX3lxTE9KS1p0N3AwSmZJZjJMejZiYnZHOUg1Y2ZkM3c3cEpodVBLNExyZjJLdloza2RTMEtXR2t5U2txeDc3WU5KdVRrYkJwTGYwSEFHNUhNSlItRVBtODFOejFLS1k2WF9rNVgwZjhzaXdnZEhGbGdqbl82SWZpNkg3UWRSUW0zVXY0dGwxZjVUSFU5UGR0eW1VZjJGZWdXclVhbGw4cEJFMFZ5RV9KTzZ1RjEtd01xM2Nid191aTVZVUFQUVZlakMxd2xDeU8ySzZCQ3VFNFZTV3dVcTFNdU1vUjlVQURfRkFn?oc=5",
+        "paywalled": false,
+        "isIndian": true,
+        "published": "2026-12-29T04:18:36.000Z"
       },
       {
         "source": "Hindu BusinessLine",
-        "title": "Sensex today | Stock Market Live Updates: Markets likely to start on a cautious note amid FII outflows",
-        "rawSummary": "Sensex, Nifty, Share Prices Live: The final week of 2026 is likely to begin on a positive note for Indian stock markets. However, analysts expect the market to remain cautious amid lack of triggers",
-        "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-28-december-2026/article71861759.ece",
+        "title": "Sensex today | Stock Market Live: Markets open red as Hormuz tanker attacks lift crude above $91",
+        "rawSummary": "Sensex, Nifty, Share Prices LIVE: After two consecutive weeks of losses, the benchmarks have entered the final week of 2026 with thin trading volumes and a lack of catalysts, as they head for their first annual loss in 11 years",
+        "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-29th-december-2026/article71865352.ece",
         "paywalled": false,
         "isIndian": true,
-        "published": "2026-12-28T01:35:12.000Z"
-      },
-      {
-        "source": "Livemint",
-        "title": "Budget may boost funds for ministries key to poverty reduction",
-        "rawSummary": "The proposed increases aim to protect gains in poverty reduction, livelihood generation and access to basic services, and prevent vulnerable households from slipping back into poverty",
-        "link": "https://www.livemint.com/economy/union-budget-fy28-poverty-reduction-ministries-welfare-schemes-india-11798353519347.html",
-        "paywalled": false,
-        "isIndian": true,
-        "published": "2026-12-28T00:35:03.000Z"
+        "published": "2026-12-29T04:14:48.000Z"
       },
       {
         "source": "Hindu BusinessLine",
-        "title": "Buzzing stocks: NTPC Green, Bharat Forge, BEML, Railtel, Greentech, IREDA, Data Patterns among others",
-        "rawSummary": "RailTel receives ₹40.50 crore work order for court digitisation in Punjab and Haryana",
-        "link": "https://www.thehindubusinessline.com/markets/buzzing-stocks-ntpc-green-bharat-forge-beml-orcin-railtel-data-patterns-among-others/article71861760.ece",
+        "title": "RBI flags cyber risks as banks and NBFCs grow more interconnected",
+        "rawSummary": "More than 2/3rd NBFCs integrated AI or are running pilots or have fully deployed AI",
+        "link": "https://www.thehindubusinessline.com/money-and-banking/rbi-flags-cyber-risks-as-banks-and-nbfcs-grow-more-interconnected/article71867362.ece",
         "paywalled": false,
         "isIndian": true,
-        "published": "2026-12-28T01:34:15.000Z"
-      },
-      {
-        "source": "NDTV Profit",
-        "title": "Bangladesh On Edge Ahead Of Sheikh Hasina's Return: Here Are Key Developments",
-        "rawSummary": "Bangladesh On Edge Ahead Of Sheikh Hasina's Return: Here Are Key Developments NDTV Profit",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeGl2TmQxZml1ekRnbVRhdDRma2Q0eHVJUXh1VVlzblQ1cWQzM0ZwbWtYbEhCTl81NlNwdTJrWHAyUnpVUm5KdG9PdVBDdFk5U1o1dWxabVlaaEVoT2x5bXEtV3FWNGRjVjdidG1aS0pOZXBHR1g5ZkY3TXVWdnBCWnI0SmpaUEJFWk5UT19tR24zM1hKQkY3U09MWFV4V1hWaEJMQ0xXdkROSnF6ZURqZVNybGJfSWk0?oc=5",
-        "paywalled": false,
-        "isIndian": true,
-        "published": "2026-12-28T01:34:09.000Z"
+        "published": "2026-12-29T04:13:46.000Z"
       },
       {
         "source": "Livemint",
-        "title": "Paints is becoming a more consumer-centric category: Birla Opus marketing head",
-        "rawSummary": "The fast-growing challenger is betting on a changing Indian consumer, with product assurance, digital traceability and a wider marketing push to take on entrenched paint industry leaders, Inderpreet Singh, head of marketing at Birla Opus, told Mint in an interview.",
-        "link": "https://www.livemint.com/companies/news/paints-is-becoming-a-more-consumer-centric-category-birla-opus-marketing-head-11798360915158.html",
+        "title": "Standard Chartered faces another online banking outage in December: What happened and which services were affected?",
+        "rawSummary": "Standard Chartered faced its second online banking outage in December, disrupting mobile and digital banking services across Singapore, Hong Kong, Malaysia and Kenya.",
+        "link": "https://www.livemint.com/companies/standard-chartered-faces-another-online-banking-outage-in-december-what-happened-and-which-services-were-affected-11798513321683.html",
         "paywalled": false,
         "isIndian": true,
-        "published": "2026-12-28T00:30:14.000Z"
+        "published": "2026-12-29T03:07:25.000Z"
       },
       {
         "source": "Livemint",
-        "title": "Amid cybersecurity boom, IT firms scout for a new growth lever",
-        "rawSummary": "Cybersecurity spending is rising, but its limited share of Indian IT revenues and a shift towards software could constrain near-term gains. Post-quantum cryptography may offer a longer-term opportunity.",
-        "link": "https://www.livemint.com/market/mark-to-market/cybersecurity-growth-indian-it-firms-revenue-opportunities-11798350912838.html",
+        "title": "Gold, silver prices today, 29 December Tuesday: 24K, 22K gold, 999 silver rates in Delhi, Mumbai, Kolkata and others",
+        "rawSummary": "Gold and silver prices rose on 29 December, with retail 24K gold climbing ₹460 to ₹1,25,440 per 10 grams and 999-purity silver gaining ₹1,360 to ₹1,50,130 per kg. Check 22K gold and silver rates in Delhi, Mumbai, Kolkata and other major cities.",
+        "link": "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-29-december-tuesday-24k-22k-gold-999-silver-rates-in-delhi-mumbai-kolkata-and-others-11798515192890.html",
         "paywalled": false,
         "isIndian": true,
-        "published": "2026-12-28T00:30:11.000Z"
-      },
-      {
-        "source": "Livemint",
-        "title": "FII underweight on India has narrowed, but there is ample room for inflows: Mirae Asset's Surana",
-        "rawSummary": "Mirae Asset’s Neelesh Surana expects earnings to grow about 15% in 2027, led by financials, autos and other sectors. What are the sectors he sees driving the bulk of this growth?",
-        "link": "https://www.livemint.com/market/stock-market-news/fpi-inflows-india-stock-market-earnings-growth-mirae-asset-neelesh-surana-11798347806634.html",
-        "paywalled": false,
-        "isIndian": true,
-        "published": "2026-12-28T00:30:09.000Z"
-      },
-      {
-        "source": "NDTV Profit",
-        "title": "Gold Rate Today, December 28: Check Gold Prices In Bengaluru, Chennai, Vizag; City-Wise Rates In Karnataka, Tamil Nadu, Andhra & Kerala",
-        "rawSummary": "Gold Rate Today, December 28: Check Gold Prices In Bengaluru, Chennai, Vizag; City-Wise Rates In Karnataka, Tamil Nadu, Andhra & Kerala NDTV Profit",
-        "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPWHU3Q3hDbW9UYXF0VnB0c1pGOTh6MlJLZERMRnpkNzBGNUEybGk5bFQ4ejd4U1lhNC02ZzlaaExOa3F5VndPdVduS19xUDhWdm1iREVuVGhMeFo4NzYwcTMxa0JFcFhXTEZXLWdFUmFkSVJ6Sld2NUZfY0JvY1NZRlBTZ0cyMmk1Z1l3VTY1aXZmVWh1bGRRY0VXNllfdko2VHNUdEZRV3ZNanl2dmM2QVdoTlV1ZWwzOGVNaWxfUDRKYm8weGtRc0NZOTgxejRiQ2J2UDZxVjJYbU5pSmpjazRPWVdPS01BYVpXTWJ1ZmJ5Y21oQ1JWODVZUXF1REnSAYcCQVVfeXFMT2VReHcySHRxY210eV9ubElVWnN4bnc0QmVuamhaSmV1ck9fLXBiOUNBRTlMRDl3UW9JWGhDdG51WHhya256QlIzaUVPcjVyM251UkgyTWJjQXdDeWxaeXVzNDlERl90WTNfYU9lYVlwRW5kOGlRVnBBT05zMG1yM29KeGVIWXZCaEVJZ3JkcXVUbDV4VElwSnVXYlZQWEhOQVNyNV9mWWhQc0JETXpvLUo0blRFZmJuTjYzSXV6eHhuNHFMdm5RUUh6dnYwVVdMSHZ6UWwwVG9sLUNJUzhrN1pRWEVIbVZ1ZW5mdHpJVFVhZUVJaExrUXRlbWhzQkY4ZlEwMTZLVUE?oc=5",
-        "paywalled": false,
-        "isIndian": true,
-        "published": "2026-12-28T01:11:38.000Z"
-      },
-      {
-        "source": "NDTV Profit",
-        "title": "'Guns, Gold, Antibiotics': Bernie Sanders Questions Why Sam Altman, Billionaires Preparing For 'Doomsday'",
-        "rawSummary": "'Guns, Gold, Antibiotics': Bernie Sanders Questions Why Sam Altman, Billionaires Preparing For 'Doomsday' NDTV Profit",
-        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPX1Nvb05LV2N0bzNvYklGc0JDUC1iOHVRTl94c25pNE1GS2owa05yeXRPMGlnS0x0cDJuSkl2LThsWFVuLW1vdzJUTE1qOXJTTmhmU2NCeEVORUJHbmU1NHVnQU1UR3FySnctU0E5MDFtY0ZkNUNHR0Rubms3N280UmgtY1VzUWg0NmtRaFZoOTBVVnR3VkFMX3AzWXJ5OVYyOTBFaHFOSVpWMUplQUpseEJVMFJJdE9adGJncDBwMDYxV2pLLXl3X3Y1OWJvVERxUUhmSHpBY2dld9IB4gFBVV95cUxNellNSGZ1NXRXUVRyaDUtejlscS1CX3kxT1JWR3ZuUkM5N1dIQmxuYlFMTVlXU3FWeXFwOW5WQWNyODJjSXlIeGZsRWNVRjJiMDhZV2xtamc5dE9kXzVkR1o5aVZkelc5cUdBS2hBcWM0TGJKX0FoOUNvWVNnSmlBOHRzbE5MU3AxU0RGUzhJcXNBVXFFVVZlNGkxRTc1ZWxWTEdYU3VIdVNBNTEyOFRrTTlQNU9fMEJOMmowTzVKeExkOWlwUzVyclVqaXlmZUd4VEEzSzMtZ01ycnk0aUpvMEpB?oc=5",
-        "paywalled": false,
-        "isIndian": true,
-        "published": "2026-12-28T01:09:47.000Z"
+        "published": "2026-12-29T04:06:20.000Z"
       },
       {
         "source": "CNBC-TV18",
-        "title": "Yes Bank shares in focus after fund raise board meet news - Here are two other vital triggers - CNBC TV18",
-        "rawSummary": "Yes Bank shares in focus after fund raise board meet news - Here are two other vital triggers CNBC TV18",
-        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQYzBIaDU1WWRLWVJhLXNPSDJRMDZPUGgyUkkxQ3VMR09qbENab29yRG91V2l2VGF2b2Fqc1gzenNPNFNmTW90SGR6akZWeU80WWgzY3Mxd0Q5eVZBSmR0czZMSVQ3dnNJMHpmdXFzUmU2TkhxOFlyQ1ZudVpiYjFRQlpjTXZpNUo4dGVJZW9iSnJhQ3R6dkNRLVo0T2M3NUU1RkIwY2JnRi14dlZrZFI3aVRidVFSSU4wOUNrUlQwUWhwOXMyN1A3ZTFCQjlfWnpzTXVaTFg4c9IB3AFBVV95cUxObXlLS25obl93cWhZSThlejV6Slp6NjFwT2ZVdnJ4Q1U4eUFyLWlVa2Qydk9fckpVUEJCVlFlcjNVNmxRM05FcFZySXFHd0phdHJTWnJLU245eml4WlNMT0hHZ055Y3YyV2NJdmxFOXdCT0tDVzBvNEpNZ21zU1lLeXMtYkdSQWNBcUtCaG1lazEtTmZRRWZKYjBIN1E5MVVZMjRhVGFNUXBUeHNqTmhlZURVQzVoMnpIVF9Ma3ZqcmZLVmh3WUQ0QjEyaUtpeGloV1l6MHZTUGtudll0?oc=5",
+        "title": "Rupee at 93.52 against dollar: Will year-end demand push it towards 94 - CNBC TV18",
+        "rawSummary": "Rupee at 93.52 against dollar: Will year-end demand push it towards 94 CNBC TV18",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNm5ZTkZlSGdrYWVNNUNCa1FhRWhTb2hmTkZfN3I5RjBNcFlBNHJVWGptN3FwVFRJaXlzOG81elE4X0RscURMOGZ3QVRLNkpSRW40YkhCMEw5X1VWU1RjSEVDb2FWMHNWc3BjVVY3eGduYllmUlkzNHFJeDBXSDVwSUZHOWdhYmlGUmpfa2tsRk5FeGMweWZEUkhaa2o5bC10aG9yMjlEdGdtcDZYdE5zS2UwNlpsR0HSAbwBQVVfeXFMT2dCOF9XVDlFTEVDOTRCdzJDc045MXJwNHFlbmZObndnT24wZnozMWkzQmxLYkZDXzNMQ2ZDRDhZSDlPRGtwNEZWQlRvcjY2R0E1WGhXNklTcVlSTTdETTlkend0dU1fM0hPOVpHVUhyTU1yVF81aWprTEg5U3g2cWRkSk94cXo1aTlGam1HQ0Q2WDlMeWtQRGl3VFgtQl9mOF94bklMVnYtamdESFlfUDhtQ1JsbXFPUFc2OU8?oc=5",
         "paywalled": false,
         "isIndian": true,
-        "published": "2026-12-28T01:03:32.000Z"
+        "published": "2026-12-29T04:03:54.000Z"
+      },
+      {
+        "source": "Hindu BusinessLine",
+        "title": "Thanjavur civil enclave deferred over Tiruchi airport proximity; AAI seeks 441 acres for Vellore",
+        "rawSummary": "Meanwhile, Vellore’s development work is complete, but the airport still awaits additional land and an aerodrome licence before flight operations can begin",
+        "link": "https://www.thehindubusinessline.com/news/national/thanjavur-civil-enclave-deferred-over-tiruchi-airport-proximity-aai-seeks-441-acres-for-vellore/article71867346.ece",
+        "paywalled": false,
+        "isIndian": true,
+        "published": "2026-12-29T04:03:40.000Z"
+      },
+      {
+        "source": "Livemint",
+        "title": "Bandhan Bank says detected a cyber security incident, banking services unaffected - what we know so far",
+        "rawSummary": "Kolkata-based Bandhan Bank said it detected a cybersecurity incident on December 28. The bank reported that preliminary assessments found its business continuity, digital banking, payments and branch operations unaffected.",
+        "link": "https://www.livemint.com/companies/news/bandhan-bank-says-detected-a-cyber-security-incident-banking-services-unaffected-what-we-know-so-far-11798512894958.html",
+        "paywalled": false,
+        "isIndian": true,
+        "published": "2026-12-29T03:00:47.000Z"
+      },
+      {
+        "source": "CNBC-TV18",
+        "title": "35% Crash in Three Sessions: Cyient DLM shares extend losses after guidance cut - CNBC TV18",
+        "rawSummary": "35% Crash in Three Sessions: Cyient DLM shares extend losses after guidance cut CNBC TV18",
+        "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxONFVRNWZvRkxKRmtrTWhHQnFHS29OYnh5OTFBYkpCT1JIVDUycUs0cExJTVpzaE95R0hMQXdWQm01enE0aEl2STJBcmtrZ3FtQXNzd215SDZGR0ZUQzJnTS1KSXlCRXNZM0Y2TmdnVVZuR0thMUU1RjNmTWUweWoxaHFqYkRZTUI0N2NlT0gyUWI5dW4tVURmMGZPQU1mNTNCaF9BSXNJUGV6dGJYaDhNOGkzMF92SVZQcE1oeTJyZ1Q0VjJ5Snd3OC0wWGQyZ3FScHYxQTRKU2FLUGluOS1LRHk5bG1uUThGSWZLel94amZ1d9IB9wFBVV95cUxOVjl0U3dteTdqRVJoWEpabF84dVFWT1ZhbXlXMmgxODlHSTNDdE9lOUZ4d1VFUzM4cTdHU3M2djAxLXd5bklMN3RxZk5PcVRXQVB4eGY4UHRyWWtpUFA0THEwRDRKNE9NbUM5Qng4STBmdlR2eEhYMUVLbDAyVW02QWx1dUxIZjlSdm1LeldVQXkxX3JWOWdIWXFhQ1hFV1laVWl0ekFxREZkb2tNZkpqdlUzZ0RpdzN1N0ZyYlFSc1VGUHRKZ2Q4SzhXU0UyZGYwQVpUX09KOXA3aHJRQXB2bXdIRXdOcHVqTjNPY0tMdXhqLTU3T01R?oc=5",
+        "paywalled": false,
+        "isIndian": true,
+        "published": "2026-12-29T04:00:44.000Z"
+      },
+      {
+        "source": "Livemint",
+        "title": "Your 2026 wrapped: learn from this year’s mistakes before making new ones",
+        "rawSummary": "Look back honestly and write down what happened, including the parts that make you look bad. Then let that record guide the next decision.",
+        "link": "https://www.livemint.com/money/personal-finance/your-2026-wrapped-learn-from-this-years-mistakes-before-making-new-ones-11798368365994.html",
+        "paywalled": false,
+        "isIndian": true,
+        "published": "2026-12-29T04:00:16.000Z"
+      },
+      {
+        "source": "Livemint",
+        "title": "Bandhan Bank stock in focus today after lender reports cyber security incident; read full statement",
+        "rawSummary": "Bandhan Bank stock will be in focus today as the lender has reported a cyber security incident. Bandhan Bank said that it has taken necessary steps after detecting a cyber attack.",
+        "link": "https://www.livemint.com/market/stock-market-news/bandhan-bank-stock-in-focus-today-after-lender-reports-cyber-security-incident-read-full-statement-11798512781731.html",
+        "paywalled": false,
+        "isIndian": true,
+        "published": "2026-12-29T02:58:11.000Z"
+      },
+      {
+        "source": "Firstpost",
+        "title": "SBI data breach: 4,280 customers' records exposed on dark web, government confirms",
+        "rawSummary": "SBI data breach: 4,280 customers' records exposed on dark web, government confirms Firstpost",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWnFBYjBVNVpyU1IxaDY0azVjSWFuUVh6OGEzX3JTdXp2Z0pnWEhJb2hXUTU0T1ZUSV8tTXF1Rk1YQ1Zwd2xiaGdzUTZOalFCNE9HZnBaSkZoZVRkOEJrc2VuNi1FQmVGelBvbkNXUWFwREdRRGFuZGJxTEhYVlpJUDI5N3hUc3VnT25DcWk3WlpkUnp5cDRBcDBQOEJSSXV1?oc=5",
+        "paywalled": false,
+        "isIndian": true,
+        "published": "2026-12-29T03:55:48.000Z"
       },
       {
         "source": "Economic Times",
-        "title": "5 career resolutions to ditch in 2027: Rethink your goals for better growth",
-        "rawSummary": "As 2026 unfolds, workers can measure whether their achievements have turned effort, time, pay growth, and career decisions into meaningful returns. Apply time saved with AI to workplace challenges, not just higher output. Before accepting an offer or postponing a move, weigh take-home pay, costs, duties, and prospects. Strengthen skills and connections, track cross-border and industry trends, assess household income risks, and seek feedback before using AI to decide.",
-        "link": "https://economictimes.indiatimes.com/wealth/earn/5-career-resolutions-to-ditch-in-2027-rethink-your-goals-for-better-growth/articleshow/137042801.cms",
+        "title": "Got a raise but still broke? Fix these 5 money habits first",
+        "rawSummary": "",
+        "link": "https://economictimes.indiatimes.com/wealth/save/got-a-raise-but-still-broke-fix-these-5-money-habits-first/slideshow/137126944.cms",
         "paywalled": false,
         "isIndian": true,
-        "published": "2026-12-28T01:00:00.000Z"
+        "published": "2026-12-29T03:43:48.000Z"
       },
       {
-        "source": "Economic Times",
-        "title": "Holiday season: Why meaningful giving matters more than the ritual of gifting",
-        "rawSummary": "The one simplification that has caught on is to allow the recipient to choose whatever they wish. There is a growth in cash and gift cards, which reduces stress for the giver and provides choices for the recipient. Corporate gifts have made this shift, providing the incentive for families to also consider the easy and lazy option of cash or voucher as a gift.",
-        "link": "https://economictimes.indiatimes.com/wealth/spend/holiday-season-why-meaningful-giving-matters-more-than-the-ritual-of-gifting/articleshow/137042336.cms",
+        "source": "Livemint",
+        "title": "Stock Market Outlook 2027: Earnings, oil prices and FPI flows to drive next leg of rally, says expert",
+        "rawSummary": "The Nifty 50 index has declined 2.9% YTD, while the BSE Sensex has slipped 3.1% in 2026 so far, data as on December 28 close.",
+        "link": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-2027-earnings-oil-prices-and-fpi-flows-to-drive-next-leg-of-rally-says-expert-11798510801116.html",
         "paywalled": false,
         "isIndian": true,
-        "published": "2026-12-28T01:00:00.000Z"
+        "published": "2026-12-29T02:36:24.000Z"
       },
       {
-        "source": "Economic Times",
-        "title": "Credit card devaluations: More benefit cuts expected in 2027; should you reassess your card?",
-        "rawSummary": "Credit card changes in 2026: Choose credit cards for their utility, not their perceived prestige. Banks will keep introducing attractive benefits to acquire customers, but they will also keep withdrawing or modifying them when the economics stop working.",
-        "link": "https://economictimes.indiatimes.com/wealth/spend/credit-card-devaluations-more-benefit-cuts-expected-in-2027-should-you-reassess-your-card/articleshow/137041781.cms",
+        "source": "Hindu BusinessLine",
+        "title": "Copper prices may see stronger recovery from Q2 2027 as supply constraints tighten",
+        "rawSummary": "Tight Chinese inventories and elevated import premiums point to supply constraints, even as cautious investors and near-term macroeconomic pressures weigh on prices",
+        "link": "https://www.thehindubusinessline.com/markets/commodities/copper-prices-may-see-stronger-recovery-from-q2-2027-as-supply-constraints-tighten/article71867330.ece",
         "paywalled": false,
         "isIndian": true,
-        "published": "2026-12-28T01:00:00.000Z"
+        "published": "2026-12-29T03:30:43.000Z"
+      },
+      {
+        "source": "Hindu BusinessLine",
+        "title": "Coal supply to power plants touches single-day record high at 2.77 MT",
+        "rawSummary": "The Ministry of Coal on Monday said that the record supply also resulted in the highest-ever single-day accretion of coal stocks at thermal power plants, amounting to 0.425 MT",
+        "link": "https://www.thehindubusinessline.com/markets/commodities/coal-supply-to-power-plants-touches-single-day-record-high-at-277-mt/article71867284.ece",
+        "paywalled": false,
+        "isIndian": true,
+        "published": "2026-12-29T03:29:41.000Z"
+      },
+      {
+        "source": "Livemint",
+        "title": "These equity mutual funds gave benchmark-beating returns over 1, 3, 5 years: Should you invest in 2027? What experts say",
+        "rawSummary": "Bank of India Small Cap, Invesco India Large &amp; Mid Cap, HSBC Midcap, Axis Multicap and Taurus Large Cap are five equity mutual funds that have beaten their benchmarks over one, three and five years. Here is what experts say about investing in these schemes in 2027.",
+        "link": "https://www.livemint.com/money/personal-finance/these-equity-mutual-funds-gave-benchmark-beating-returns-over-1-3-5-years-should-you-invest-in-2027-what-experts-say-11798509769360.html",
+        "paywalled": false,
+        "isIndian": true,
+        "published": "2026-12-29T03:28:02.000Z"
       }
     ],
     "global": [
       {
+        "source": "Livemint",
+        "title": "US stock market today: Xerox share price jumps 35% despite Wall Street sell-off; rises 220% in 7 sessions",
+        "rawSummary": "US stock market today: Xerox share price today opened with an upside gap at $1.39 per stock and finished at $1.77 per share, recording over 35% rise against previous close of $1.31 per share",
+        "link": "https://www.livemint.com/market/stock-market-news/us-stock-market-today-xerox-share-price-jumps-35-despite-wall-street-sell-off-rises-220-in-7-sessions-11798514908415.html",
+        "paywalled": false,
+        "isIndian": false,
+        "published": "2026-12-29T04:02:29.000Z"
+      },
+      {
+        "source": "Livemint",
+        "title": "US markets today: How Nvidia, Broadcom, AMD and other AI stocks performed amid fall in Wall Street futures? Explained",
+        "rawSummary": "US markets today: Nvidia shares fell around 3% in pre-market trading, while AMD declined 1.5% and Broadcom dropped 3.2%. Intel and Marvell Technology were also under pressure, with losses of up to 4% before the opening bell.",
+        "link": "https://www.livemint.com/market/stock-market-news/us-markets-today-how-nvidia-broadcom-amd-and-other-ai-stocks-performed-amid-fall-in-wall-street-futures-explained-11798511715238.html",
+        "paywalled": false,
+        "isIndian": false,
+        "published": "2026-12-29T03:09:34.000Z"
+      },
+      {
+        "source": "Livemint",
+        "title": "Strategists Downplay Intervention Threat Despite Yen Weakness",
+        "rawSummary": "Japanese authorities will likely wait for the yen to weaken further before stepping in to support it, according to strategists, even after Monday’s slide brought the currency close to levels that prompted intervention by Japan and the US over the summer.",
+        "link": "https://www.livemint.com/market/strategists-downplay-intervention-threat-despite-yen-weakness-11798512353946.html",
+        "paywalled": false,
+        "isIndian": false,
+        "published": "2026-12-29T02:45:53.000Z"
+      },
+      {
+        "source": "Livemint",
+        "title": "US markets today: USA Rare Earth, MP Materials and other rare earth stocks jump after escalation in US-China trade war",
+        "rawSummary": "US markets today: USA Rare Earth shares jumped 13.13% to close at $6.89, while Critical Metals surged 19.39% to $3.51. MP Materials gained around 2% to trade near $42.37 in afternoon trading, while Energy Fuels also advanced during the session.",
+        "link": "https://www.livemint.com/market/stock-market-news/us-markets-today-usa-rare-earth-mp-materials-and-other-rare-earth-stocks-jump-after-escalation-in-us-china-trade-war-11798510455088.html",
+        "paywalled": false,
+        "isIndian": false,
+        "published": "2026-12-29T02:31:59.000Z"
+      },
+      {
         "source": "CNBC-TV18",
-        "title": "Asian markets fall as US tightens chip export curbs on China - CNBC TV18",
-        "rawSummary": "Asian markets fall as US tightens chip export curbs on China CNBC TV18",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVldaTzVpOFlMSGY2YkdCTjVGbVliUzRHS0ZhYW1yZUh0STR5aWhDbWpPMmFNNkg5NnR6SVQ3aDZxYm40QVktR0NfS0RJNWk1WHpmMFB6aXVRRHNoX3ZkcWY4NjBta0lzX3FPN2Fwd0FWa2s1Vk5PbXZQSXFkcFdjeGdOUkw0RHlrRXhlZmtGbmIyU3htalQ1RHY1VlBYTWJIT1d1TW55UUd5bmhydmVxdXdaWXdNNjhDcGR2V0VR0gHDAUFVX3lxTFBpTU5BZmtldGRjUmYxbnYwU3M3SGloeE53MHpRYXYzUEJlVFZoeGg2OUxPRUNKT0R2ZzZPRlhOR3dES2hsS3JteTFZUFpxbEdvV2JTeURyaC01blJYWFJHTGdOR0FBYUFiYzFWQTExN3J0ZmlqVVNjYkYweG5jbFV5d0twdm81SzZDX2VTZFZFaXBTNDJkZS1VeTVMQXYzbV9BY212TUFvMWVmTzVtZXphUE9KYTFXR1FFZ19GYkhEUzNtbw?oc=5",
+        "title": "Aluminium falls in metals selloff as US strikes on Cuba add to investor caution - CNBC TV18",
+        "rawSummary": "Aluminium falls in metals selloff as US strikes on Cuba add to investor caution CNBC TV18",
+        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMXVyWWEyMWlmbVJUd1NZbXFhVGVPUW5lMkh2MGxXbnRVS1BUQ0tzQ2xLcW1TVUxhd2Z2UkFIZU84c3d4U0lfNmhRSHdUN2RtRlBBcVhPRHF1b3lod3MzbXp0UU5TQ0VTUl9OQmdURi0tZzJpQmR0d2t2M0dCNjFqcEtCSnN0TDY3WnZXRnVJNmdGbnhfUUE4UUx4ZUdFMnNWRnhKVTJsYk9fUVNZT0ZlQUsybm5xZ3p1UEkzdHYzX2x1ek1wbzRhYVFvT19TVVh6X2fSAdcBQVVfeXFMT0Z5TU5hZi1ZZVNvRlJPWWpkV0t0QmtrZndqRVJiNDVjTHludUNpbG1hRzBUbklGY1VSR1ljNnFGMmpTVDRwNGhOTDdJRFNmQVQwS05pQmpfc1FnM3cyRkZoMnNOZmpMVC1NT1U5SkExNEdqb3g0VlRWNDFlS2dINGswcVRlSktGUDNJR1BWNURHdFZCa2VCQnpZYm1BLUNibVNmTFFjVVhISElIc21OSkZmNXk4TmlDc081Zm9tSHJsdTFpa2d4YlRSbjBJUmw3cmVJa3hRd00?oc=5",
         "paywalled": false,
         "isIndian": false,
-        "published": "2026-12-28T01:37:23.000Z"
+        "published": "2026-12-29T03:28:14.000Z"
       },
       {
         "source": "Investing.com",
-        "title": "China submits draft AI bill to top legislature for first review, Xinhua reports",
+        "title": "China’s Wang Yi opposes U.S. strikes on Cuba, cites international law",
         "rawSummary": "",
-        "link": "https://www.investing.com/news/stock-market-news/china-submits-draft-ai-bill-to-top-legislature-for-first-review-xinhua-reports-5104235",
+        "link": "https://www.investing.com/news/stock-market-news/chinas-wang-yi-opposes-us-strikes-on-cuba-cites-international-law-93CH-5105736",
         "paywalled": false,
         "isIndian": false,
-        "published": "2026-12-28T02:30:21.000Z"
+        "published": "2026-12-29T04:20:13.000Z"
       },
       {
         "source": "Investing.com",
-        "title": "Oil falls as US push for direct talks with Iran reduces Middle East tensions",
+        "title": "Australia opposes U.S. strikes on Cuba, urges diplomacy",
         "rawSummary": "",
-        "link": "https://www.investing.com/news/commodities-news/oil-falls-as-us-push-for-direct-talks-with-iran-reduces-middle-east-tensions-5104234",
+        "link": "https://www.investing.com/news/stock-market-news/australia-opposes-us-strikes-on-cuba-urges-diplomacy-93CH-5105734",
         "paywalled": false,
         "isIndian": false,
-        "published": "2026-12-28T02:24:21.000Z"
+        "published": "2026-12-29T04:17:00.000Z"
       },
       {
         "source": "Investing.com",
-        "title": "Yen briefly hits 5-month low after BOJ policy signals",
+        "title": "Trump’s Taiwan remarks raise concerns over US policy shift",
         "rawSummary": "",
-        "link": "https://www.investing.com/news/forex-news/yen-briefly-hits-5month-low-after-boj-policy-signals-5104233",
+        "link": "https://www.investing.com/news/stock-market-news/trumps-taiwan-remarks-raise-concerns-over-us-policy-shift-5105728",
         "paywalled": false,
         "isIndian": false,
-        "published": "2026-12-28T02:21:22.000Z"
+        "published": "2026-12-29T04:12:57.000Z"
       },
       {
         "source": "Investing.com",
-        "title": "Electrolux says cyberattack on Australian online stores may impact 18,000 customers",
+        "title": "Asia FX: Yen nears intervention threshold as Cuba strikes bolster dollar demand",
         "rawSummary": "",
-        "link": "https://www.investing.com/news/stock-market-news/electrolux-says-cyberattack-on-australian-online-stores-may-impact-18000-customers-5104197",
+        "link": "https://www.investing.com/news/forex-news/asia-fx-yen-nears-intervention-threshold-as-cuba-strikes-bolster-dollar-demand-5105733",
         "paywalled": false,
         "isIndian": false,
-        "published": "2026-12-28T02:06:22.000Z"
+        "published": "2026-12-29T04:12:54.000Z"
       },
       {
-        "source": "Investing.com",
-        "title": "China’s industrial profit growth slows to 3-month low in November as demand stays weak",
-        "rawSummary": "",
-        "link": "https://www.investing.com/news/economic-indicators/chinas-industrial-profits-rise-148-in-januarynovember-5104175",
+        "source": "Economic Times",
+        "title": "Oil edges up as Hormuz attacks stoke supply concern",
+        "rawSummary": "Oil prices edged higher in Asian trading as attacks on shipping in the Strait of Hormuz kept fears of Gulf supply disruptions alive. Brent reached $90.56 a barrel, while WTI rose to $80.33 after Monday's drop. Traders shrugged off the earlier rally tied to US strikes on Havana. Iran rejected talks without sanctions relief and an end to the blockade, as tankers were hit near Oman.",
+        "link": "https://economictimes.indiatimes.com/markets/commodities/news/oil-edges-up-as-hormuz-attacks-stoke-supply-concern/articleshow/137125600.cms",
         "paywalled": false,
         "isIndian": false,
-        "published": "2026-12-28T01:48:15.000Z"
-      },
-      {
-        "source": "Investing.com",
-        "title": "Japanese education minister resigns over fundraising scandal",
-        "rawSummary": "",
-        "link": "https://www.investing.com/news/stock-market-news/japanese-education-minister-resigns-over-fundraising-scandal-5104229",
-        "paywalled": false,
-        "isIndian": false,
-        "published": "2026-12-28T01:30:37.000Z"
+        "published": "2026-12-29T02:07:57.000Z"
       },
       {
         "source": "Firstpost",
-        "title": "Trump's U-Turn: US president won't sign China AI chip bill, warns of fallout",
-        "rawSummary": "Trump's U-Turn: US president won't sign China AI chip bill, warns of fallout Firstpost",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQY0VydFRlWjNVYlh3dVNuQXMyeEVXaTNVYTd1MUV6Nmc5eldPdEFZRlp2aU5tUEZxUGdBeFl1TXZRNlpFVlpQX2tpZW5uaXFYQlhkb2ZkU1oxOTAxbU1Ga0dIeWRTaHBXTW8xSUVjQ2E5aU0xV0tUMl9ZY29iaTN6Ulg0VUxYcU9xSk1ib1BhOWZhSmRDRTFMbVJsZ9IBoAFBVV95cUxOMGcybFNSSjVjNjhqVml4N0ZoNHQzblA3RUsxakFPTnJpaEpDNlRBWDg5bl9TUlNGT0MzWk1mb3hqcDBKZ1ltM1RuSnU3Vk9IU1dtWDJ3OEdjb1dYMVc2NTQ5X3E1U2stQTFzczBhMVZtaHhhNlprX2JvZ1ptT3pjOUZ0RkhGY2JkVFNtYXYwejJob2ZBOWw5MWFJMklfZFNK?oc=5",
+        "title": "US strikes Iranian sea drone suspected of trying to lay mines in Strait of Hormuz",
+        "rawSummary": "US strikes Iranian sea drone suspected of trying to lay mines in Strait of Hormuz Firstpost",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQmctLTZxRHdQWW9HZFQ5NTFZa2I4YmxmX2FlNldzQ3VrN3MxRlVJbFliX1FJaVFwMHNFdWxXLXVOQkdtaGdxQl9sUGYySE0zc3RzRDVnbzhxblVQc2VvVmU1T0JlOXZ1RmJqNFZBa19COFdqSG1xc196VDJ3NnZBa0dvbFNUbkQ0T0lRUGlNc0NvSFpWZ09Ga25DdUNvbjUwOS1KY2p5V0huYU9vOEF0bdIBtgFBVV95cUxQLVZEekFjRWpKTk5jZkZDdHZrRkdvR3FLaFBfVUdmaTNlQzlNT3ozZldNVW9ZTlB5QXdYS2ttU2U0RHJNeHYwY1dicmhPZ2E2NHV6LVZHMGpLejVYN2pJY1JxN2FMUEZrSkdSNWVPZVloWnFMZjVzTFlwZGp4aHBkVm5Edk5UazVjVmF0eUtnNF9WOTViTjM1SlNDM21HcFF3R0NRTzlHM2VhWE9hdTBjVDJ4YTRSQQ?oc=5",
         "paywalled": false,
         "isIndian": false,
-        "published": "2026-12-28T00:22:12.000Z"
+        "published": "2026-12-29T02:39:32.000Z"
       },
       {
-        "source": "CNBC-TV18",
-        "title": "US stock futures see modest losses to start final week of 2026 - Watch out for this important trigger - CNBC TV18",
-        "rawSummary": "US stock futures see modest losses to start final week of 2026 - Watch out for this important trigger CNBC TV18",
-        "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOUVMxeFJERGRuQnFWR0llMzNlZmJhazNVc0dwNDhrQ2FPY2ZjV0ZxbTk2a2FQWFlXUVJtUy1ZSXBoa2pDRjFYV1JCSkhtZDVjT0RSS09NdUUteXVJWUxfeDFabWc3ckJfUUViTlptcUJRY29LWkhTN1IxMlA3V2NHaklYSVlhMGw4WXEzWlhYbDZiTjJ3VlpMNWZKdkM1VUNlZ1pjOHZ0dEhsVjZURlRBR2xiUzIzdGNZZlZadHlwVTc3eFIxcXBSV3RnekVyS0lpalFTMGFlU253emdUSTdIUi1yMTk0dG9UVzU3Qzk1T1Zma3ht0gH6AUFVX3lxTFA4QldfcE9QQWY3bWcwM0o0YUlqTzJFYVpUMWx4dEZiTTRFSWdlNGx6VElHcEdmVWJpLWZHQXE2cjZaNTZUSFF1U3NvQ2xlSS0yb1ZJbWpVM1NFVzcxRzZsaFNsYXBWZ24tZU5ENXBZX3RzaW5mbXF4QkJRd3JvSFhtVGRhaVF2U2VnTFRiUnl3OFFGWVRaRVU1UVVQa3M4TDhIazRidTZaYjFGMmZJQmxObVBuX3VQb1ZNTm15TjRtRnp0d2dKN2JPcElZLWhucFpIYXNSYWRKbExJdUdVeVRqZm1vdHZIZzgtYkFJUnBuc2M0b3JMaUtseHc?oc=5",
+        "source": "Investing.com",
+        "title": "Hong Kong home prices ease for a second month in November",
+        "rawSummary": "",
+        "link": "https://www.investing.com/news/economy-news/hong-kong-home-prices-ease-for-a-second-month-in-november-5105730",
         "paywalled": false,
         "isIndian": false,
-        "published": "2026-12-27T23:31:28.000Z"
+        "published": "2026-12-29T03:36:17.000Z"
       },
       {
-        "source": "Livemint",
-        "title": "Netflix pays nearly $4 billion for next two FIFA World Cups, but why are US lawmakers raising concerns?",
-        "rawSummary": "Netflix has reportedly paid nearly $4 billion for US rights to the 2030 and 2034 FIFA World Cups. However, US lawmakers are concerned that millions of fans may need a paid subscription to watch matches previously available on free television.",
-        "link": "https://www.livemint.com/companies/news/netflix-pays-nearly-4-billion-for-next-two-fifa-world-cups-but-why-are-us-lawmakers-raising-concerns-11798392061062.html",
+        "source": "Investing.com",
+        "title": "Asia stocks rebound as investors shrug off U.S. strikes on Cuba, chip curbs",
+        "rawSummary": "",
+        "link": "https://www.investing.com/news/stock-market-news/asia-stocks-rebound-as-investors-shrug-off-us-strikes-on-cuba-chip-curbs-5105729",
         "paywalled": false,
         "isIndian": false,
-        "published": "2026-12-27T17:42:18.000Z"
-      },
-      {
-        "source": "Livemint",
-        "title": "Mercedes-Benz CEO wants business model overhaul as China sales plunge 31%: What’s driving the change?",
-        "rawSummary": "Mercedes-Benz CEO Ola Källenius says the company's export model must change as China sales plunge 31% and US trade policies shift. 2. With China sales down 31% and global competition intensifying,",
-        "link": "https://www.livemint.com/companies/news/mercedesbenz-ceo-wants-business-model-overhaul-as-china-sales-plunge-31-per-cent-what-s-driving-the-change-11798378544657.html",
-        "paywalled": false,
-        "isIndian": false,
-        "published": "2026-12-27T14:21:30.000Z"
+        "published": "2026-12-29T03:33:39.000Z"
       },
       {
         "source": "Livemint",
-        "title": "US stock markets this week: Wall Street ends 2nd straight week in green - Will Santa rally extend another week?",
-        "rawSummary": "US stocks posted a second consecutive weekly gain, with the Dow up 1.95%, the S&amp;P 500 1.78% and the Nasdaq 1.20%. Investors will watch Federal Reserve minutes and year-end trading to see whether the Santa rally continues, alongside developments in US-China trade policy.",
-        "link": "https://www.livemint.com/market/stock-market-news/us-stock-markets-this-week-wall-street-ends-2nd-straight-week-in-green-will-santa-rally-extend-another-week-11798376249416.html",
+        "title": "Chip smuggling scandal: Singapore charges Megaspeed over illegal transfer of AI servers worth $160 million to China",
+        "rawSummary": "Singapore prosecutors charged Megaspeed over illegal transfer of 576 servers worth $161.84 million, including servers equipped with Nvidia H800 chips. The case is part of broader investigations into suspected fraud and export-control violations involving restricted AI hardware to Chinese firms.",
+        "link": "https://www.livemint.com/companies/news/chip-smuggling-scandal-singapore-charges-megaspeed-over-illegal-transfer-of-ai-servers-worth-160-million-to-china-11798507008605.html",
         "paywalled": false,
         "isIndian": false,
-        "published": "2026-12-27T13:40:50.000Z"
-      },
-      {
-        "source": "Hindu BusinessLine",
-        "title": "BLS International Services eyes France-based TLScontact",
-        "rawSummary": "Deal could strengthen BLS’ European footprint and challenge VFS Global’s dominance",
-        "link": "https://www.thehindubusinessline.com/companies/bls-international-services-eyes-france-based-tlscontact/article71861599.ece",
-        "paywalled": false,
-        "isIndian": false,
-        "published": "2026-12-27T12:57:40.000Z"
-      },
-      {
-        "source": "NDTV Profit",
-        "title": "'Tell Us Before You Come': DK Shivakumar To Virat Kohli After Karnataka 'Scare'",
-        "rawSummary": "'Tell Us Before You Come': DK Shivakumar To Virat Kohli After Karnataka 'Scare' NDTV Profit",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOenp1TlNSVFhhSW8zN3ZmV2oxV1BFdkFaSk94MmZibTBEcEFMLXJsMW9jOWFrLTFUYVV5MmtmdHpCcUk3Q3c3Y1lVeEt3XzcwTEI0WENDd2k3OEhOWGx5Sy11aXZ4MjBsUVBDQnVfWVc5bmxCYU13MnctWjhHR1dPczh5WG9femtza3ZieUZGZWVTbkRqR1FTU2hfWU54TDlXNzJKMVN1V1g3eTJ1RUJGSjNfTHg2ems?oc=5",
-        "paywalled": false,
-        "isIndian": false,
-        "published": "2026-12-27T09:47:31.000Z"
+        "published": "2026-12-29T01:30:40.000Z"
       }
     ],
     "compliance": [
       {
-        "source": "Financial Express",
-        "title": "Sebi eases road to mainboard, but SMEs face cost concerns - The Financial Express",
-        "rawSummary": "Sebi eases road to mainboard, but SMEs face cost concerns The Financial Express",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQc1BxWDE2WThfVWZ1NXNIcXhTenFjSVBoSUZtWkw5WlFJNjRWYjQyMWxaUEtDR2dYaVAyY2Z4enVWVGNIRGJnUE9VRkdtcGFXMTltdzVpMW5YX2pYTGdEeTVFSDYzeWhVcFFXSzN4UnhzT1BEaXpldlpNREFFS0xEODlNSG1GMm5DT0w2NWdNS3NBZ3pDM2VaZ1Y2dFhfcHRhWjBXTWt0aWjSAa8BQVVfeXFMTVF5SjZFUXBQYWJWNjNBR0xnTUhHaEFURUFLWUI5YkZabXdJSU80aGVTSFV0VFdnRE1CSUZ2TXg5NTNLclZ4UEI4Rng4RUxUZlNsQURUMlU2MFNYSl9FWEtsa0drNGxpZXlnbUNId2pGanI0aUFheGdhWWEwd1dXdzNXTGZWQnFlV2lxTzFCMTgzM3Jnal8yQlFJWmV4SXIzSnhMQlVpWURiQVRWUk5KUQ?oc=5",
+        "source": "Livemint",
+        "title": "EPF and NPS: the big pension changes of 2026 and what they mean for subscribers",
+        "rawSummary": "Retirement schemes changed significantly in 2026. EPFO simplified withdrawals, raised the mandatory EPF wage ceiling and approved proposals for more flexible access to savings. PFRDA expanded NPS with healthcare funding, retirement income options and easier account opening.",
+        "link": "https://www.livemint.com/money/personal-finance/epf-and-nps-the-big-pension-changes-of-2026-and-what-they-mean-for-subscribers-11798189425723.html",
         "paywalled": false,
         "isIndian": true,
-        "published": "2026-12-28T00:57:43.000Z"
+        "published": "2026-12-28T12:01:52.000Z"
       },
       {
-        "source": "Livemint",
-        "title": "New UPI rules from January 1, 2027: Changes in SMS alerts, email notifications and more customers should know",
-        "rawSummary": "The Reserve Bank of India (RBI) has issued a fresh guidelines for small-value digital payments made using Unified Payments Interface (UPI). These changes for SMS alerts will be applicable for every electronic banking transaction worth ₹500 or less.",
-        "link": "https://www.livemint.com/money/personal-finance/new-upi-rules-from-january-1-2027-changes-in-sms-alerts-email-notifications-and-more-customers-should-know-11798379436189.html",
+        "source": "NSE",
+        "title": "Measure in respect of companies with high Promoter as well as non - Promoter 'Encumbrance' as per Reg. 28(3) of SEBI (SAST) Regulation 2011.",
+        "rawSummary": "",
+        "link": "https://nsearchives.nseindia.com/content/circulars/SURV78244.zip",
         "paywalled": false,
         "isIndian": true,
-        "published": "2026-12-27T15:30:13.000Z"
+        "published": "2026-12-27T18:30:00.000Z"
       }
     ]
   }
